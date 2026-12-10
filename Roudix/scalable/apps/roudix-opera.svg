@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc2840" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc2840" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc2840" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc2840" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc2840" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc2840" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc2840)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc2840)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(2.00791)"><g stroke-width="3.78"><path fill="#c25919" d="M32.002 4.996C17.089 4.996 5 17.086 5 31.998 5 46.911 17.089 59 32.002 59s27.002-12.089 27.002-27.002S46.915 4.996 32.002 4.996M32 13c7.732 0 14 8.507 14 19s-6.268 19-14 19-14-8.507-14-19 6.268-19 14-19" style="paint-order:stroke markers fill" transform="scale(.26458)"/><path fill="#853f16" d="M38.5 10c-5.465 0-10.417 2.309-14.092 6.049C26.596 14.127 29.199 12.999 32 13c7.732 0 14 8.507 14 19s-6.268 19-14 19c-2.8 0-5.404-1.127-7.592-3.049 3.675 3.74 8.627 6.05 14.092 6.049C49.822 54 59 44.15 59 32s-9.178-22-20.5-22M18.133 29.523l-.03.26c.008-.088.022-.173.03-.26m-.029 4.693.029.26c-.008-.087-.022-.172-.03-.26z" style="paint-order:stroke markers fill" transform="scale(.26458)"/></g></g></g>
+</svg>

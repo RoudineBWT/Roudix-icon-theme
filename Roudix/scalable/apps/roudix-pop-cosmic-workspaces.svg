@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc3139" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc3139" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc3139" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc3139" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc3139" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc3139" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc3139)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc3139)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(0.53125)"><circle cx="31.998" cy="31.998" r="27.001" fill="#f88439"/><path fill="#fff1dc" d="M21.5 37.25v10.14c0 .613.514 1.11 1.147 1.11h17.956c.633 0 1.147-.497 1.147-1.11V37.25z"/><path fill="#ff984d" d="M21.5 35.36c0-.613.513-1.11 1.146-1.11h17.957c.634 0 1.147.497 1.147 1.11v1.89H21.5z"/><path fill="#fff1dc" d="M14 20v10.139c0 .613.514 1.11 1.147 1.11h17.956c.633 0 1.147-.497 1.147-1.11V20z"/><path fill="#ff984d" d="M14 18.11c0-.613.513-1.11 1.146-1.11h17.957c.634 0 1.147.498 1.147 1.11V20H14z"/><path fill="#fff1dc" d="M37.25 21.5v6c0 .414.341.75.762.75h11.226c.42 0 .762-.336.762-.75v-6z"/><path fill="#ff984d" d="M37.25 20c0-.414.34-.75.761-.75H49.24c.42 0 .76.336.76.75v1.5H37.25z"/></g></g>
+</svg>

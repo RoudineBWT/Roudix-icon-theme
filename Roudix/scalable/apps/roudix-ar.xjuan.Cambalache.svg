@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc656" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc656" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc656" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc656" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc656" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc656" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc656)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc656)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(0.53125)"><path style="fill:#ffd495" d="m 57.19932,56.998029 c 1.5512,0 2.8008,-1.249583 2.8008,-2.80076 V 18.999772 h -56 v 35.199497 c 0,1.551178 1.25,2.80076 2.8,2.80076 h 50.4 z"/> <path style="fill:#863f16" d="m 57.2,6.999944 c 1.5512,0 2.8,1.247982 2.8,2.79996 v 9.199868 H 4 V 9.799904 C 4,8.248726 5.2488,6.999944 6.8,6.999944 Z"/> <path style="opacity:0.1;fill:#fff1dc" d="M 6.8007812,7 C 5.2496034,7 4,8.2493467 4,9.8002057 L 4,10.8 C 4,9.2491415 5.2496034,7.9997945 6.8007812,7.9997945 l 50.3984378,0 C 58.749196,7.9997945 60,9.2491415 60,10.8 L 60,9.8002057 C 60,8.2493467 58.749196,7 57.199219,7 L 6.8007812,7 Z"/> <path style="opacity:0.2" d="m 4,54.2 0,0.999795 C 4,56.749454 5.2496034,58 6.8007812,58 L 57.199219,58 C 58.749196,58 60,56.749454 60,55.199795 L 60,54.2 c 0,1.54966 -1.250804,2.800205 -2.800781,2.800205 l -50.3984378,0 C 5.2496034,57.000205 4,55.74966 4,54.2 Z"/> <path style="opacity:0.2" d="M 2,13 V 51.500004 C 2,55 5.428571,55 5.428571,55 H 50 Z m 8,19 18,14 H 10 Z"/> <path style="fill:#e97126" d="M 2,12 V 50.500004 C 2,54 5.428571,54 5.428571,54 H 50 Z m 8,19 18,14 H 10 Z"/> <rect style="opacity:0.2" width="10" height="6" x="48" y="11" rx="2"/> <rect style="fill:#fc883e" width="10" height="6" x="48" y="10" rx="2"/></g></g>
+</svg>

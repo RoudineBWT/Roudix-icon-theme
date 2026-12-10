@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc3401" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc3401" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc3401" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc3401" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc3401" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc3401" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc3401)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc3401)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(4.190 3.590) scale(0.61905)"><g id="i3401_b" transform="matrix(.29636 0 0 .29636 1.1194 6.7967)"> <path d="m175.06 102.55-64.73 37.4-12.22-7.05-0.05-0.05-52.45-30.3c-3.59-2.34-6.51-5.53-8.57-9.12-2.4-4.14-3.7-8.9-3.7-13.83 0-4.44 2.23-8.11 5.47-10.29 0.44-0.27 0.87-0.52 1.33-0.76 3.48-1.77 7.84-1.91 11.73 0.35l14.13 7.84 9.5 5.59 2.46 1.54 32.36 18.67 32.28-18.65 32.45 18.65z"/> <path class="cls-1" d="m117.1 31.81c-8.25-4.76-18.56 1.2-18.56 10.72s4.6 17.77 12.14 22.86l31.93 18.51 0.08-0.03 32.36-18.7z" fill="#ff994e"/> <path class="cls-2" d="m110.68 65.39c-7.54-5.09-12.14-13.66-12.14-22.86 0-4.53 2.37-8.31 5.74-10.45-0.16 0.09 0.16-0.09 0 0l-50.51 28.38-8.11 4.9-5.53 3.18c3.48-1.77 7.84-1.91 11.73 0.35l13.91 7.92 12.19 7.05 32.36 18.67 32.28-18.65-31.93-18.51v0.02z" fill="#ca5b1a"/> </g></g></g>
+</svg>

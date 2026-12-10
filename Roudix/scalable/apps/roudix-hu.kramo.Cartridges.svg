@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgt312" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="sht312" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glt312" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbt312" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="fot312" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgt312" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgt312)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#sht312)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(8.000 8.150) scale(0.50000)"><rect width="52" height="44" x="6" y="6" fill="#ed762b" rx="8" ry="8"/><path fill="#2e1d12" d="M35.5 54a1 1 0 1 1 2 0 1 1 0 0 1-2 0M33 53h-5a1 1 0 1 0 0 2h5a1 1 0 1 0 0-2"/><g stroke-width=".5"><path fill="#2e1d12" d="M42 16H22a2 2 0 0 0-2 2v20a2 2 0 0 0 2 2h20a2 2 0 0 0 2-2V18a2 2 0 0 0-2-2"/><path fill="#f68136" d="M40.5 20h-17a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h17a1 1 0 0 0 1-1V21a1 1 0 0 0-1-1"/><path fill="#7f3c16" d="M48.5 27c1.38 0 2.5-1.008 2.5-2.25s-1.12-2.25-2.5-2.25-2.5 1.008-2.5 2.25S47.12 27 48.5 27m6-3c1.38 0 2.5-1.008 2.5-2.25s-1.12-2.25-2.5-2.25-2.5 1.008-2.5 2.25S53.12 24 54.5 24m-40-1.75a1.75 1.75 0 1 0-3.5 0v6.5a1.75 1.75 0 1 0 3.5 0z"/><path fill="#7f3c16" d="M16.5 24H9a1.5 1.5 0 1 0 0 3h7.5a1.5 1.5 0 1 0 0-3"/><path fill="#9b4817" d="M55 32h-7a.5.5 0 1 0 0 1h7a.5.5 0 0 0 0-1m0 2.5h-7a.5.5 0 1 0 0 1h7a.5.5 0 0 0 0-1m0 2.5h-7a.5.5 0 1 0 0 1h7a.5.5 0 0 0 0-1"/><path fill="#7f3c16" d="M11 34.5H9a1 1 0 1 0 0 2h2a1 1 0 1 0 0-2m5.5 0h-2a1 1 0 1 0 0 2h2a1 1 0 1 0 0-2"/></g></g></g>
+</svg>

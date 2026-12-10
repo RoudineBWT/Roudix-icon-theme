@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgt44" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="sht44" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glt44" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbt44" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="fot44" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgt44" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgt44)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#sht44)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(2.00791)"><circle cx="8.502" cy="8.466" r="7.144" fill="#994b1a" style="paint-order:stroke fill markers"/><circle cx="8.502" cy="8.466" r="6.35" fill="#fff6e8" opacity=".15" style="paint-order:stroke fill markers"/><path fill="#fff6e8" d="M8.466 4.685c1.89 0 3.109.238 3.663.7.555.47.835 1.506.835 3.097v.347H8.467V7.811h3.29q-.082-1.314-.511-1.67c-.342-.292-1.274-.438-2.78-.438zm0 6.552c1.384 0 2.286-.08 2.694-.244.415-.165.616-.512.616-1.055h1.188q-.001 1.454-.835 1.884-.83.428-3.663.426zm-.006 1.011q-2.832 0-3.663-.695c-.554-.463-.828-1.493-.828-3.077q-.002-2.387.828-3.09c.555-.464 1.774-.701 3.663-.701h.006v1.018H8.46q-2.259 0-2.79.438c-.275.238-.446.793-.5 1.67h3.297V8.83H5.15c.037 1.042.207 1.7.53 1.975q.522.43 2.78.432h.005v1.012z"/></g></g>
+</svg>

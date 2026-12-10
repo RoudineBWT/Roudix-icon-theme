@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc3543" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc3543" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc3543" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc3543" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc3543" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc3543" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc3543)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc3543)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(9.143 10.400) scale(0.46429)"><path d="m8 7c-2.216 0-4 1.784-4 4v17h56v-17c0-2.216-1.784-4-4-4z" style="fill:#ffb869"/> <path d="m44.000003 34.000074v7h13.999997l-7-7z" style="opacity:.2"/> <path d="m44.000003 33.000037v7h13.999997l-7-7z" style="fill:#c75a1a"/> <path d="m15.081136 16.000037c-1.486969 3.190157-2.331136 6.675018-2.331136 10.500018 0 12.854658 9.524251 23.444769 21.250003 23.500019h8v-34h-8v25c-7.039064-0.05844-12.750002-6.334137-12.750002-14.499982 0-4.159156 1.472393-7.79808 3.839112-10.500018zm28.918867 9.000037v7h6.999997l7-7z" style="opacity:.2"/> <path d="m44.000003 24.000037v7h6.999997l7-7z" style="fill:#c75a1a"/> <path d="m15.081136 15c-1.486969 3.190157-2.331136 6.675018-2.331136 10.500018 0 12.854658 9.524251 23.444769 21.250003 23.500019h8v-34h-8v25c-7.039064-0.05844-12.750002-6.334137-12.750002-14.499982 0-4.159156 1.472393-7.79808 3.839112-10.500018z" style="fill:#8c461a"/> <path d="m8 7c-2.216 0-4 1.784-4 4v1c0-2.216 1.784-4 4-4h48c2.216 0 4 1.784 4 4v-1c0-2.216-1.784-4-4-4z" style="fill:#fff6e8;opacity:.2"/></g></g>
+</svg>

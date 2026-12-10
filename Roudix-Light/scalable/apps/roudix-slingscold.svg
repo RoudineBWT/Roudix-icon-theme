@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc1335" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc1335" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc1335" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc1335" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc1335" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc1335" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc1335)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc1335)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(0.53125)"><g stroke-width="17" transform="translate(1.882 .22)scale(.05882)"><circle cx="512" cy="540.36" r="459" fill="#ffd89f" color="#4a2a16"/><path fill="#a74f1a" d="M785.45 251.25c-218.22 0-370.92 201.29-370.92 201.29-157.66 20.882-252.32 129.47-252.32 129.47 43.854-1.045 87.49-9.45 156.4-9.45s11.34 63.788 11.34 63.788c20.882 41.764 80.799 88.83 80.799 88.83 28.187-30.278 60.481-19.844 60.481-19.844v158.76c110.68-95.013 113.87-236.25 113.87-236.25 202.56-132.6 200.34-376.59 200.34-376.59zM606.84 376.46c35.176 0 63.787 28.613 63.787 63.788s-28.612 63.788-63.787 63.788c-35.176 0-63.787-28.613-63.787-63.788s28.612-63.788 63.787-63.788M299.71 679.34s-67.567 64.656-67.569 125.21c61.603 0 88.572-8.527 126.16-68.041 0 0-21.651 17.955-62.371 17.955 0 0-10.838-23.967 3.78-75.128z"/></g></g></g>
+</svg>

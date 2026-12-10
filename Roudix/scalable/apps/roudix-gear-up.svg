@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc1858" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc1858" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc1858" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc1858" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc1858" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc1858" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc1858)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc1858)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(4.651 4.353) scale(0.60465)"><path style="opacity:0.2" d="m 32.7,11 c -14,0 -20.524373,11.766708 -20.7,22 -0.17025,9.920008 6,21 18.6,21 9.8,0 12.6,-6 12.6,-6 l 1.8,6 h 7 V 30 H 33 v 9 h 7 c 0,0 0.4,5 -8,5 -7,0 -10,-5.679181 -10,-11 0,-5.320819 3.7,-13 10.7,-13 7,0 9.3,6 9.3,6 h 9.6 c 0,0 -2.1,-15 -18.9,-15 z"/> <path style="fill:#ffb062" d="m 32.7,10 c -14,0 -20.524373,11.766708 -20.7,22 -0.17025,9.920008 6,21 18.6,21 9.8,0 12.6,-6 12.6,-6 l 1.8,6 h 7 V 29 H 33 v 9 h 7 c 0,0 0.4,5 -8,5 -7,0 -10,-5.679181 -10,-11 0,-5.320819 3.7,-13 10.7,-13 7,0 9.3,6 9.3,6 h 9.6 c 0,0 -2.1,-15 -18.9,-15 z"/></g></g>
+</svg>

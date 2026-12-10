@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc1067" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc1067" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc1067" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc1067" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc1067" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc1067" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc1067)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc1067)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(-0.471 -1.071) scale(2.89028)"><defs><filter id="i1067_a" width="1.21" height="1.222" x="-.105" y="-.111" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation=".392"/></filter></defs><text xml:space="preserve" x="3.717" y="13.054" stroke-width=".311" filter="url(#i1067_a)" font-family="'URW Bookman'" font-size="12.432" font-style="italic" font-weight="300" opacity=".15" style="line-height:1.25" word-spacing="0"><tspan x="3.717" y="13.054">F</tspan></text><text xml:space="preserve" x="3.717" y="12.7" fill="#fff1dc" stroke-width=".311" font-family="'URW Bookman'" font-size="12.432" font-style="italic" font-weight="300" style="line-height:1.25" word-spacing="0"><tspan x="3.717" y="12.7">F</tspan></text></g></g>
+</svg>

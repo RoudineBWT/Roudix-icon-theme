@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc989" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc989" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc989" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc989" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc989" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc989" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc989)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc989)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(4.341 4.693) scale(0.63415)"><path d="m31 30c-10.769553 0-20 4.70101-20 10.5s9.230447 10.5 20 10.5 20-4.70101 20-10.5-9.230447-10.5-20-10.5zm0 4c8.560414 0 16 2.910149 16 6.5s-7.439586 6.5-16 6.5-16-2.910149-16-6.5 7.439586-6.5 16-6.5z" style="opacity:.2"/> <path d="m31 29c-10.769553 0-20 4.70101-20 10.5s9.230447 10.5 20 10.5 20-4.70101 20-10.5-9.230447-10.5-20-10.5zm0 4c8.560414 0 16 2.910149 16 6.5s-7.439586 6.5-16 6.5-16-2.910149-16-6.5 7.439586-6.5 16-6.5z" style="fill:#e56c21"/> <path d="m31.5 10-6.5 7h4v26h5v-26h4z" style="opacity:.2"/> <path d="m31.5 9-6.5 7h4v26h5v-26h4z" style="fill:#d15f19"/></g></g>
+</svg>

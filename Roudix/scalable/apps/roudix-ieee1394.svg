@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc2077" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc2077" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc2077" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc2077" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc2077" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc2077" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc2077)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc2077)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(-2.000 -2.600) scale(0.81250)"><path style="fill:#ff8f45" d="M 22.804688 16.085938 L 17.146484 21.744141 L 19.269531 23.865234 L 24.925781 18.207031 L 22.804688 16.085938 z M 41.189453 16.085938 L 35.53125 21.744141 L 41.189453 27.400391 L 46.845703 21.744141 L 41.189453 16.085938 z M 26.339844 19.623047 L 20.683594 25.279297 L 22.804688 27.400391 L 28.460938 21.744141 L 26.339844 19.623047 z M 32 24 A 7 7 0 0 0 25 31 A 7 7 0 0 0 32 38 A 7 7 0 0 0 39 31 A 7 7 0 0 0 32 24 z M 32 27 A 4 4 0 0 1 36 31 A 4 4 0 0 1 32 35 A 4 4 0 0 1 28 31 A 4 4 0 0 1 32 27 z M 28 40 L 28 43 L 36 43 L 36 40 L 28 40 z M 28 45 L 28 48 L 36 48 L 36 45 L 28 45 z"/> <path style="fill:#ffebcd;opacity:0.2" d="M 8.1992188 4 C 5.8724189 4 4 5.8724189 4 8.1992188 L 4 9.1992188 C 4 6.8724189 5.8724189 5 8.1992188 5 L 55.800781 5 C 58.127581 5 60 6.8724189 60 9.1992188 L 60 8.1992188 C 60 5.8724189 58.127581 4 55.800781 4 L 8.1992188 4 z"/></g></g>
+</svg>

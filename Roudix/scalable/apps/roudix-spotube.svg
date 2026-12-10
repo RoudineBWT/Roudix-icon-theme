@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgt709" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="sht709" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glt709" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbt709" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="fot709" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgt709" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgt709)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#sht709)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(-2.000 -0.569) scale(0.81250)"><path fill="#da631a" d="M32 15.565a11.713 11.713 0 0 0-11.739 11.739v3.522l1.76 1.172 1.762-1.172v-3.522c0-4.555 3.662-8.217 8.217-8.217s8.217 3.662 8.217 8.217v3.522l1.761 1.172 1.76-1.172v-3.522A11.713 11.713 0 0 0 32 15.565"/><path fill="#c45a19" d="M20.261 30.826a3.517 3.517 0 0 0-3.522 3.522v5.87a3.517 3.517 0 0 0 3.522 3.52l3.522-.001V30.824zm5.87 0c-.65 0-1.174.524-1.174 1.174v10.565c0 .65.523 1.174 1.173 1.174s1.174-.524 1.174-1.174V32c0-.65-.523-1.174-1.174-1.174m11.738 0c-.65 0-1.173.524-1.173 1.174v10.565c0 .65.523 1.174 1.174 1.174s1.173-.524 1.173-1.174V32c0-.65-.523-1.174-1.173-1.174m2.348 0v12.913l3.522.002a3.517 3.517 0 0 0 3.522-3.521v-5.87a3.517 3.517 0 0 0-3.522-3.522z"/></g></g>
+</svg>

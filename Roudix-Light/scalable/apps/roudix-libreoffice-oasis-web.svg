@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc2416" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc2416" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc2416" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc2416" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc2416" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc2416" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc2416)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc2416)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(-9.800 -10.920) scale(3.93078)"><defs><clipPath id="i2416_a"><circle cx="3231.5" cy="891.5" r="6.5" fill="#9f4d1a" color="#6b3818" transform="translate(-123 -1753.6)"/></clipPath></defs><circle cx="8.466" cy="8.466" r="2.646" fill="#c5591a"/><g fill="none" stroke="#df6721" stroke-linecap="round" stroke-width=".813" clip-path="url(#i2416_a)" transform="translate(-1245.7 356.3)scale(.40347)"><path d="M3110.726-868.88c-7.182 2.53-7.349 9.446-5.63 12.491" clip-path="none"/><path d="M3116-861.64c-3.58-6.721-10.441-5.848-13.194-3.691"/><path d="M3104.6-857.04c1.668-7.43 8.516-8.407 11.742-7.059M3108-854.37c.668-5.78 5.563-7.045 8-6.264"/><path d="M3111-855.64c1.919-7.37-3.721-11.374-7.207-11.652"/><path d="M3101.4-861.11c4.634 6.043 11.259 4.055 13.621 1.476"/></g></g></g>
+</svg>

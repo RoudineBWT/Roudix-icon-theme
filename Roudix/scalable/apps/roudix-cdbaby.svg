@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc926" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc926" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc926" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc926" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc926" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc926" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc926)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc926)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(6.320 6.240) scale(0.52000)"><path style="opacity:0.2" d="m 13.999857,9.000715 0,25.999628 L 24.9997,28.500436 35.999543,22.000529 24.9997,15.500622 13.999857,9.000715 Z m 23.999657,13.999799 0,19.999714 L 45.9994,38.0003 53.999285,33.000371 45.9994,28.000443 37.999514,23.000514 Z m -17.999742,11.999829 0,23.999657 9.999857,-5.999915 9.999857,-5.999914 -9.999857,-5.999914 -9.999857,-5.999914 z"/> <path style="fill:#ff964b" d="m 13.999857,8.0007722 0,25.9996278 L 24.9997,27.500493 35.999543,21.000586 24.9997,14.500679 13.999857,8.0007722 Z m 23.999657,13.9997998 0,19.999714 L 45.9994,37.000357 53.999285,32.000429 45.9994,27.0005 37.999514,22.000572 Z M 19.999772,34.0004 l 0,23.999657 9.999857,-5.999914 9.999857,-5.999914 -9.999857,-5.999914 -9.999857,-5.999915 z"/> <path style="opacity:0.1;fill:#fff1dc" d="M 6.8007812 4 C 5.2496034 4 4 5.2496034 4 6.8007812 L 4 7.8027344 C 4 6.2515566 5.2496034 5.0019531 6.8007812 5.0019531 L 57.199219 5.0019531 C 58.749196 5.0019531 60 6.2515566 60 7.8027344 L 60 6.8007812 C 60 5.2496035 58.749196 4 57.199219 4 L 6.8007812 4 z"/></g></g>
+</svg>

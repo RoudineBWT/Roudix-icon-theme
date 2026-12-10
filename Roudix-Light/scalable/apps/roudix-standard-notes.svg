@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc579" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc579" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc579" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc579" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc579" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc579" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc579)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc579)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(6.857 17.507) scale(0.53571)"><path style="fill:#bc561a" d="M 6.8008,4 C 5.2496,4 4,5.25 4,6.8 V 18 H 60 V 6.8 C 60,5.25 58.75,4 57.2,4 Z"/> <path style="opacity:0.2" d="M 12,26 V 29 H 52 V 26 Z M 12,33 V 36 H 44 V 33 Z M 12,40 V 43 H 48 V 40 Z M 12,47 V 50 H 40 V 47 Z"/> <path style="fill:#fff6e8;opacity:0.2" d="M 6.8008 4 C 5.2496 4 4 5.2508 4 6.8008 L 4 7.8008 C 4 6.2508 5.2496 5 6.8008 5 L 57.199 5 C 58.749 5 60 6.2508 60 7.8008 L 60 6.8008 C 60 5.2508 58.749 4 57.199 4 L 6.8008 4 z"/></g></g>
+</svg>

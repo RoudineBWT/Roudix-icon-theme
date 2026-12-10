@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc3050" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc3050" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc3050" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc3050" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc3050" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc3050" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc3050)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc3050)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(13.600 9.533) scale(0.43333)"><path style="fill:#ff9b4f" d="M 16 4.6953 C 9.916 6.4944 5.2953 11.628 4.2344 18 L 16 18 L 16 4.6953 z M 16 18 L 16 32 L 30 32 L 30 18 L 16 18 z M 16 32 L 4 32 L 4 43.201 C 4 44.156 4.0828 45.089 4.2344 46 L 16 46 L 16 32 z M 16 46 L 16 59.307 C 17.52 59.756 19.131 60 20.801 60 L 30 60 L 30 46 L 16 46 z"/> <rect style="opacity:0.2" width="6" height="60" x="29" y="3" rx="3" ry="3"/> <rect style="fill:#843e16" width="6" height="60" x="29" y="2" rx="3" ry="3"/> <circle style="opacity:0.2" cx="32" cy="33" r="12"/> <circle style="fill:#a04a17" cx="32" cy="32" r="12"/> <path style="fill:#ffac5f" d="M 35,27 V 37 L 42,32 Z M 29,27 V 37 L 22,32 Z"/> <path style="opacity:0.1;fill:#fff1dc" d="M 34.83,4 C 34.42,2.8327 33.311,2 32,2 30.689,2 29.58,2.8327 29.17,4 M 20.801,4 C 11.494,4 4,11.494 4,20.801 V 21.801 C 4,12.494 11.494,5 20.801,5 H 43.199 C 52.506,5 60,12.494 60,21.801 V 20.801 C 60,11.494 52.506,4 43.199,4 Z"/></g></g>
+</svg>

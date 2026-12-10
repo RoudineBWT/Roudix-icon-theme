@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc2232" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc2232" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc2232" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc2232" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc2232" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc2232" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc2232)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc2232)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(2.00791)"><path fill="#f48037" d="M15.61 8.466a7.144 7.144 0 0 1-7.144 7.144 7.144 7.144 0 0 1-7.143-7.144 7.144 7.144 0 0 1 7.143-7.143 7.144 7.144 0 0 1 7.144 7.143"/><rect width="7.937" height="7.937" x="4.498" y="4.498" fill="#894519" rx="1.323" ry="1.323" style="paint-order:markers stroke fill"/><path fill="#ffefd6" d="M5.36 5.36h1.344c.803 0 1.452.627 1.452 1.7v.016c0 1.085-.78 1.688-1.381 1.695l-.483.006H5.36zm1.243 2.796c.374 0 .932-.306.932-1.08v-.015c0-.764-.558-1.08-.932-1.08h-.621v2.175zm3.572-2.796c-.493 0-.932.163-1.239.47s-.47.746-.47 1.239c0 .492.163.931.47 1.238s.746.47 1.239.47c.45 0 .79-.141 1.008-.289.219-.148.338-.322.338-.322l.051-.078V6.913H10.02v.621h.932v.336c-.02.024-.025.042-.115.103-.13.088-.336.183-.661.183-.362 0-.621-.11-.8-.288-.178-.178-.287-.438-.287-.8 0-.36.109-.62.287-.799.179-.178.438-.287.8-.287.36 0 .621.109.8.287l.438-.44c-.306-.306-.745-.469-1.238-.469zM5.05 10.951h3.106v.621H5.05z"/></g></g>
+</svg>

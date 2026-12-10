@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc3129" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc3129" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc3129" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc3129" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc3129" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc3129" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc3129)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc3129)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(3.200 2.600) scale(0.65000)"><path style="opacity:0.2" d="M 14.962891,13 C 13.269769,13 12,14.375589 12,15.962891 V 50.037109 C 12,51.730231 13.375589,53 14.962891,53 H 49.037109 C 50.730231,53 52,51.624411 52,50.037109 V 15.962891 C 52,14.269769 50.730231,13 49.037109,13 Z M 20,23 h 7 v 20 h -7 z m 17,0 h 7 v 20 h -7 z"/> <path style="fill:#fff1dc" d="M 14.962891 12 C 13.269769 12 12 13.375589 12 14.962891 L 12 49.037109 C 12 50.730231 13.375589 52 14.962891 52 L 49.037109 52 C 50.730231 52 52 50.624411 52 49.037109 L 52 14.962891 C 52 13.269769 50.730231 12 49.037109 12 L 14.962891 12 z M 20 22 L 27 22 L 27 42 L 20 42 L 20 22 z M 37 22 L 44 22 L 44 42 L 37 42 L 37 22 z"/></g></g>
+</svg>

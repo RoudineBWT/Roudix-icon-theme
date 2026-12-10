@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc3275" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc3275" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc3275" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc3275" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc3275" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc3275" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc3275)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc3275)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(4.190 3.590) scale(0.61905)"><g> <path d="m21.5 28a10.5 10.5 0 0 0-10.5 10.5 10.5 10.5 0 0 0 10.5 10.5h0.003906 10.496v-10.5a10.5 10.5 0 0 0-10.5-10.5z" fill="#fd893f" stroke-width="1.05"/> <path d="m42.5 28c-5.799 0-10.5 4.701-10.5 10.5v10.5h10.5c5.799 0 10.5-4.701 10.5-10.5s-4.701-10.5-10.5-10.5z" fill="#d05f19" stroke-width="1.05"/> <path d="m41.899 19.302a14 14 0 0 0-19.799 0 14 14 0 0 0 0 19.799l9.8995 9.8995 9.8995-9.8995a14 14 0 0 0 0-19.799z" fill="#dd651a"/> <path d="m42.5 28c-5.799 0-10.5 4.701-10.5 10.5v10.5l9.9004-9.9004c2.7734-2.7742 4.2557-6.5848 4.0859-10.504-1.1201-0.39427-2.2989-0.5957-3.4863-0.5957z" fill="#b95518" stroke-width="1.05"/> <path d="m21.5 28c5.799 0 10.5 4.701 10.5 10.5v10.5l-9.9004-9.9004c-2.7734-2.7742-4.2557-6.5848-4.0859-10.504 1.1201-0.39427 2.2989-0.5957 3.4863-0.5957z" fill="#ec7529" stroke-width="1.05"/> </g></g></g>
+</svg>

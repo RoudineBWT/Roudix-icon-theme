@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgt737" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="sht737" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glt737" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbt737" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="fot737" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgt737" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgt737)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#sht737)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(2.00791)"><defs><linearGradient id="i737_a" x1="47" x2="59.998" y1="41" y2="53.978" gradientTransform="translate(-.004 .27)scale(.26458)" gradientUnits="userSpaceOnUse"><stop offset="0"/><stop offset="1" stop-color="#5f3015" stop-opacity="0"/></linearGradient></defs><rect width="14.816" height="12.171" x="1.058" y="2.381" fill="#e2691d" rx="1.372" ry="1.323"/><rect width="4.233" height=".529" x="5.292" y="8.99" fill="#fff1dc" paint-order="stroke markers fill" ry=".265"/><path fill="#fff1dc" d="M3.973 4.19a.26.26 0 0 0-.262.13.264.264 0 0 0 .097.362l2.842 1.64-2.842 1.641a.264.264 0 0 0-.097.362c.074.127.235.17.362.097L7.28 6.57a.26.26 0 0 0 .127-.225l.002-.022-.002-.023a.26.26 0 0 0-.127-.224L4.073 4.223a.3.3 0 0 0-.1-.033" paint-order="stroke markers fill"/><path fill="url(#i737_a)" d="m15.872 9.215-5.337 5.337h4.767c.316 0 .57-.238.57-.535z" opacity=".15"/></g></g>
+</svg>

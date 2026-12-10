@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgt566" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="sht566" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glt566" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbt566" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="fot566" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgt566" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgt566)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#sht566)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(0.53125)"><path style="opacity:0.2" d="m 4.0507982,32.000818 c -0.0118,0.33399 -0.050799,0.661981 -0.050799,0.999972 C 3.9999996,48.512352 16.487647,61 31.99921,61 47.510773,61 59.99842,48.512352 59.99842,33.00079 c 0,-0.337671 -0.03904,-0.665262 -0.05078,-0.999972 C 59.419655,47.042394 47.172,59.000056 31.998428,59.000056 16.824456,59.000056 4.5772013,47.042394 4.0492162,32.000818 Z"/> <rect style="fill:#ea7327" width="56" height="56" x="4" y="4" rx="27.999" ry="27.999"/> <path style="opacity:0.1;fill:#fff1dc" d="M 32 4.0019531 C 16.488437 4.0019531 4 16.488437 4 32 C 4 32.113445 4.0112809 32.224116 4.0175781 32.335938 C 4.3691114 17.134609 16.711158 5 32 5 C 47.288842 5 59.630889 17.134609 59.982422 32.335938 C 59.988693 32.224116 60 32.113445 60 32 C 60 16.488437 47.511563 4.0019531 32 4.0019531 z"/> <g style="opacity:0.2" transform="matrix(1.9999436,0,0,1.9999436,2.000056,1.0012972)"> <path d="M 6,9 6,23 9,23 9,18.801 13,23 16,23 11,16 16,9 13,9 9,13.199 9,9 Z m 11,3 0,5.0001 8,0 0,-5 -2,0 0,3 -1,0 0,-3 -2,0 0,3 -1,0 0,-3 z m 0,6 0,2 8,0 0,-2 z m 0,3 0,2 2,0 0,-2 z m 3,0 0,2 5,0 0,-2 z"/> </g> <g style="fill:#fff1dc" transform="matrix(1.9999436,0,0,1.9999436,2.000056,0.0017484)"> <path d="M 6,9 6,23 9,23 9,18.801 13,23 16,23 11,16 16,9 13,9 9,13.199 9,9 Z m 11,3 0,5.0001 8,0 0,-5 -2,0 0,3 -1,0 0,-3 -2,0 0,3 -1,0 0,-3 z m 0,6 0,2 8,0 0,-2 z m 0,3 0,2 2,0 0,-2 z m 3,0 0,2 5,0 0,-2 z"/> </g></g></g>
+</svg>

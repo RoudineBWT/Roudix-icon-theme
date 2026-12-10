@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc294" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc294" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc294" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc294" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc294" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc294" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc294)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc294)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(2.00791)"><circle cx="8.466" cy="8.466" r="7.144" fill="#ffefd6" style="paint-order:stroke markers fill"/><path fill="#e56e26" d="M8.295 3.294a5.2 5.2 0 0 0-3.499 1.515 5.19 5.19 0 0 0-.423 6.848l1.09-1.09a3.664 3.664 0 0 1 .413-4.678 3.66 3.66 0 0 1 3.812-.859v1.311l1.958-1.958a5.2 5.2 0 0 0-3.351-1.09z" style="paint-order:stroke markers fill"/><path fill="#ffa458" d="m12.561 5.301-1.09 1.09a3.664 3.664 0 0 1-.415 4.679 3.66 3.66 0 0 1-3.811.858v-1.312L5.95 11.912l-.663.662a5.19 5.19 0 0 0 6.85-.424 5.19 5.19 0 0 0 .423-6.85z" style="paint-order:stroke markers fill"/><circle cx="13.229" cy="13.229" r="3.439" fill="#da611b" style="paint-order:stroke fill markers"/><path fill="#fff6e8" d="M12.179 13.513c0 .609.011.821-.38.821-.39 0-.7.127-.7.483s.368.528.597.528.684-.16.684-.643v-2.183l1.953-.453v1.671s.023.201-.235.201-.828-.074-.828.471c0 .546.552.511.638.511s.643-.091.643-.74v-3.068l-2.383.46z"/></g></g>
+</svg>

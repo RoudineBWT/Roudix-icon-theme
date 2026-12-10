@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc309" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc309" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc309" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc309" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc309" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc309" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc309)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc309)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(6.021 5.974) scale(0.55319)"><path style="opacity:0.2" d="M 23,14 16,22.5 9,31 h 7 V 51 H 30 V 31 h 7 l -7,-8.5 z m 19,7 v 12 h -5.800781 l 4.90039,5.599609 L 46,44.199219 50.900391,38.599609 55.800781,33 H 50 V 21 Z"/> <rect style="fill:#fff1dc" width="14" height="22" x="16" y="28"/> <path style="fill:#fff1dc" transform="matrix(1.920918,0,0,1.3466945,-4.9357132,-1.248352)" d="m 14.542897,10.580241 3.644091,6.311751 3.644091,6.311751 -7.288182,0 -7.2881818,-1e-6 3.6440908,-6.31175 z"/> <rect style="fill:#ffad60" width="8" height="16" x="42" y="-36" transform="scale(1,-1)"/> <path style="fill:#ffad60" transform="matrix(1.3446426,0,0,-0.88723402,26.445,52.58715)" d="m 14.542897,10.580241 3.644091,6.311751 3.644091,6.311751 -7.288182,0 -7.2881818,-1e-6 3.6440908,-6.31175 z"/> <path style="opacity:0.2;fill:#fff1dc" d="M 8.1992188 4 C 5.8724187 4 4 5.8724187 4 8.1992188 L 4 9.1992188 C 4 6.8724188 5.8724187 5 8.1992188 5 L 55.800781 5 C 58.127581 5 60 6.8724188 60 9.1992188 L 60 8.1992188 C 60 5.8724187 58.127581 4 55.800781 4 L 8.1992188 4 z"/></g></g>
+</svg>

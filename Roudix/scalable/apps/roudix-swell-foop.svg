@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgt725" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="sht725" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glt725" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbt725" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="fot725" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgt725" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgt725)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#sht725)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(2.00791)"><g stroke-width=".962" transform="translate(-.339 -291.61)scale(1.04)"><rect width="13.229" height="13.229" x="1.852" y="281.92" fill="#9e4a17" paint-order="markers stroke fill" rx="2.035" ry="2.035"/><path fill="#e2681c" d="M8.467 281.917v6.614h6.614v-4.58a2.03 2.03 0 0 0-2.035-2.034h-4.58zm-6.615 6.615v4.579a2.03 2.03 0 0 0 2.035 2.035h4.58v-6.614z"/><path fill="#fff1dc" d="m5.16 283.29.55 1.173 1.23.188-.89.912.21 1.29-1.1-.61-1.101.61.21-1.29-.89-.912 1.23-.188z"/><circle cx="11.774" cy="285.23" r="1.526" fill="#fff1dc"/><path fill="#fff1dc" d="M10.248 290.31h3.053v3.053h-3.053z"/><circle cx="5.159" cy="291.84" r="1.526" fill="#fff1dc"/></g></g></g>
+</svg>

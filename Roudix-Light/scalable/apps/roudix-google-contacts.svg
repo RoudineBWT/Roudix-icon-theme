@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc854" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc854" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc854" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc854" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc854" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc854" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc854)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc854)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(0.53125)"><circle style="opacity:0.2" cx="32" cy="17" r="12"/> <path style="opacity:0.2" d="M 28,31 C 16.954,31 8,39.954 8,51 V 55 C 8,58.314 10.686,61 14,61 H 44 C 50.648,61 56,55.648 56,49 V 43 C 56,36.352 50.648,31 44,31 Z"/> <rect style="fill:#e8722a" width="32" height="30" x="24" y="30" rx="12" ry="12"/> <circle style="fill:#b9551a" cx="32" cy="16" r="12"/> <path style="fill:#fe8b41" d="M 28,30 H 34 A 6,6 0 0 1 40,36 V 54 A 6,6 0 0 1 34,60 H 14 A 6,6 0 0 1 8,54 V 50 A 20,20 0 0 1 28,30 Z"/> <path style="fill:#b9551a" d="M 28,30 H 36 A 12,12 0 0 1 48,42 V 48 A 12,12 0 0 1 36,60 H 22 A 6,6 0 0 1 16,54 V 42 A 12,12 0 0 1 28,30 Z"/> <path style="fill:#fff6e8;opacity:0.2" d="M 28 30 C 16.954 30 8 38.954 8 50 L 8 51 C 8 39.954 16.954 31 28 31 L 44 31 C 50.648 31 56 36.352 56 43 L 56 42 C 56 35.352 50.648 30 44 30 L 28 30 z"/> <path style="fill:#fff6e8;opacity:0.1" d="M 32 4 A 12 12 0 0 0 20 16 A 12 12 0 0 0 20.035 16.5 A 12 12 0 0 1 32 5 A 12 12 0 0 1 43.979 16.305 A 12 12 0 0 0 44 16 A 12 12 0 0 0 32 4 z"/></g></g>
+</svg>

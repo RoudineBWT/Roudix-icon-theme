@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc1458" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc1458" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc1458" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc1458" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc1458" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc1458" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc1458)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc1458)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(0.53125)"><path style="opacity:0.2" d="M 32,33 A 28,14 0 0 0 3.9999998,47 28,14 0 0 0 32,61 28,14 0 0 0 60,47 28,14 0 0 0 32,33 Z"/> <path style="fill:#e56d26" d="M 32,32 A 28,14 0 0 0 3.9999998,46 28,14 0 0 0 32,60 28,14 0 0 0 60,46 28,14 0 0 0 32,32 Z"/> <path style="opacity:0.2" d="M 32,19 A 28,14 0 0 0 3.9999998,33 28,14 0 0 0 32,47 28,14 0 0 0 60,33 28,14 0 0 0 32,19 Z"/> <path style="fill:#ff8e44" d="M 32,18 A 28,14 0 0 0 3.9999998,32 28,14 0 0 0 32,46 28,14 0 0 0 60,32 28,14 0 0 0 32,18 Z"/> <path style="opacity:0.2" d="M 32,5 A 28,14 0 0 0 3.9999998,19 28,14 0 0 0 32,33 28,14 0 0 0 60,19 28,14 0 0 0 32,5 Z"/> <path style="fill:#ffc878" d="M 32,4 A 28,14 0 0 0 3.9999998,18 28,14 0 0 0 32,32 28,14 0 0 0 60,18 28,14 0 0 0 32,4 Z"/> <path style="opacity:0.2;fill:#fff6e8" d="M 32 4 A 28 14 0 0 0 4 18 A 28 14 0 0 0 4.0410156 18.410156 A 28 14 0 0 1 32 5 A 28 14 0 0 1 59.953125 18.537109 A 28 14 0 0 0 60 18 A 28 14 0 0 0 32 4 z"/> <rect style="fill:#e46d26" width="32" height="32" x="32" y="30" rx="2.909" ry="2.909"/> <rect style="fill:#fff6e8" width="10" height="8" x="35" y="35"/> <rect style="opacity:0.5;fill:#fff6e8" width="2" height="10.182" x="39" y="40.18"/> <rect style="opacity:0.5;fill:#fff6e8" width="2" height="10.182" x="38" y="-53.82" transform="rotate(90)"/> <rect style="fill:#fff6e8" width="10" height="8" x="35" y="48"/> <rect style="fill:#fff6e8" width="10" height="8" x="51" y="35"/></g></g>
+</svg>

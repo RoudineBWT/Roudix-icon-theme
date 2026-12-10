@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc3605" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc3605" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc3605" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc3605" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc3605" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc3605" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc3605)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc3605)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(-0.556 -1.637) scale(3.63961)"><path d="m6.5509 3.5134v0.0015502h-0.5643v2.9109h-0.84748c-1.026 0-1.852 0.82601-1.852 1.852 0 1.026 0.82601 1.852 1.852 1.852h1.08v-5.17e-4h0.82577v-2.6473h1.14c1.0993 0 1.9843-0.88501 1.9843-1.9843s-0.88501-1.9843-1.9843-1.9843h-1.634zm0.49402 1.0583h1.14c0.51302 0 0.92602 0.41301 0.92602 0.92602s-0.41301 0.92602-0.92602 0.92602h-1.14v-1.852zm-1.9058 2.9124h0.84748v1.5875h-0.84748c-0.43973 0-0.79373-0.35401-0.79373-0.79373 0-0.43973 0.35401-0.79373 0.79373-0.79373z" fill="#df6721" stroke-width="0"/></g></g>
+</svg>

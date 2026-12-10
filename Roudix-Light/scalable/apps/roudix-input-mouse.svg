@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc1363" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc1363" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc1363" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc1363" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc1363" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc1363" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc1363)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc1363)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(0.53125)"><path fill="#af521a" d="m32 4-.074.004h-.008C22.946 4.06 14 13.358 14 20.336v23.07C14 52.888 20.75 60 32 60c11.25.002 18-7.108 18-16.59V20.972c0-7.252-8.988-16.906-18-16.964z"/><path d="m32 4-.073.003h-.008C22.947 4.059 14 13.357 14 20.335V32h36V20.972c0-7.252-8.988-16.906-18-16.964z" opacity=".1"/><path d="m32 4-.073.003h-.008C22.947 4.059 14 13.357 14 20.335V32h18V4.008z" opacity=".1"/><path fill="#f58138" d="M32 11c1.653 0 3 1.249 3 2.787v7.429C35 22.752 33.653 24 32 24s-3-1.248-3-2.786v-7.43C29 12.248 30.347 11 32 11"/><circle cx="32" cy="55" r="1" fill="#f58138" paint-order="markers stroke fill"/></g></g>
+</svg>

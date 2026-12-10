@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc1932" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc1932" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc1932" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc1932" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc1932" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc1932" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc1932)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc1932)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(2.00791)"><g transform="translate(0 -280.07)"><circle cx="8.466" cy="288.53" r="7.144" fill="#e46d25" style="paint-order:stroke markers fill"/><path fill="#fff6e8" d="M11.133 286.44c-.016.08-.158.239-.238.239H8.517a.34.34 0 0 0-.317.317v.159a.34.34 0 0 0 .317.317h2.061c.159 0 .278.142.238.317a9 9 0 0 1-.238.793c-.079.198-.158.476-.475.476H8.517c-.238 0-.317.174-.476.396-.143.174-1.427 1.982-1.427 1.982v-5.47c0-.477.317-.873.872-.873h3.647c.159 0 .278.159.238.317zm-3.647-2.14c-1.269 0-1.665.317-1.665 1.665v7.216c0 .317.119.396.198.396s.182-.087.278-.238c.063-.095 2.458-3.489 2.458-3.489H10.3c.793 0 .872-.475 1.03-1.03.08-.397.556-2.22.793-3.33.159-.794-.079-1.19-.872-1.19z"/></g></g></g>
+</svg>

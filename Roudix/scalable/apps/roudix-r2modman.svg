@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgt665" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="sht665" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glt665" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbt665" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="fot665" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgt665" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgt665)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#sht665)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(0.53125)"><path d="M32 5A26.94 26.94 0 0 0 5 32a26.94 26.94 0 0 0 27 27 26.94 26.94 0 0 0 27-27A26.94 26.94 0 0 0 32 5" style="fill:#6b3415;fill-opacity:1;stroke:none;stroke-opacity:1"/><path d="M32 5A26.94 26.94 0 0 0 5 32c0 5.68 1.74 10.938 4.713 15.277l47.994-23.576A26.94 26.94 0 0 0 32 5" style="fill:#8a4117;fill-opacity:1;stroke:none;stroke-opacity:1"/><path d="M22.5 16.533v30.705h5.036V34.75h3.45l8.204 12.488h5.926l-9.73-14.1c10-4.244 5.836-16.605-1.298-16.605Zm5.09 4.225c3.457 0 8.328-.122 8.328 4.416 0 3.293-2.128 5.278-8.328 5.278z" style="fill:#fff1dc;fill-opacity:1;stroke:none;stroke-width:.428284px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"/></g></g>
+</svg>

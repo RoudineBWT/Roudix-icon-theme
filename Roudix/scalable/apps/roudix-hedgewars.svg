@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgt304" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="sht304" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glt304" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbt304" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="fot304" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgt304" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgt304)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#sht304)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(0.53125)"><circle cx="32" cy="30.583" r="27" fill="#ffe3ba" style="paint-order:stroke fill markers"/><g transform="translate(8.615 8.615)scale(.73077)"><rect width="14" height="14" x="-54" y="-54" fill="#ff8c42" rx="7" ry="7" transform="scale(1 -1)rotate(90)"/><path fill="#fc883e" d="m8 38 8.43-12.768 6.842 11.851z"/><path fill="#ed762b" d="m6 27 14-7v14z"/><path fill="#e66d22" d="m8 17.849 14.988-3.067L19.447 28z"/><path fill="#ce5e19" d="m14 9.232 15.272.917L22.43 22Z"/><rect width="40" height="40" x="-48" y="-58" fill="#f17b30" rx="20" ry="20" transform="scale(1 -1)rotate(90)"/><rect width="14" height="14" x="-56" y="-36" fill="#ff8c42" rx="7" ry="7" transform="scale(1 -1)rotate(90)"/><g fill="#fff1dc" transform="matrix(1.3333 0 0 1.2727 8.667 -2.364)"><ellipse cx="26" cy="22" rx="4" ry="5"/><ellipse cx="30" cy="21" rx="4" ry="5"/></g><ellipse cx="45.5" cy="26" fill="#532b14" rx="1.5" ry="2"/><path fill-rule="evenodd" d="M50.598 36c-2.185.525-3.53 2.285-5.685 2.763-1.551.302-3.593-.98-5.046-.264-.814.4-2.923 1.458-1.221 2.14 0 0 1.003.405 2.267.767 1.265.361 2.73.773 4.28.511 1.75-.296 3.16-1.31 4.355-2.202s2.08-1.73 2.08-1.73c.824-.758.192-1.976-1.03-1.986z" opacity=".6"/><ellipse cx="51.5" cy="24" fill="#532b14" rx="1.5" ry="2"/></g></g></g>
+</svg>

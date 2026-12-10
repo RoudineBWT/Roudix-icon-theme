@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc868" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc868" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc868" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc868" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc868" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc868" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc868)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc868)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(2.00791)"><path fill="#ffd79c" d="M1.587 8.463v4.766c0 1.136.887 2.058 2.008 2.114h4.872v-6.88z" style="paint-order:stroke markers fill"/><path fill="#ffefd6" d="M3.704 1.587a2.11 2.11 0 0 0-2.117 2.117v4.76h6.88V1.587z" style="paint-order:stroke markers fill"/><path fill="#ea742c" d="M8.467 1.587v13.756h4.87a2.11 2.11 0 0 0 2.009-2.114V3.704a2.11 2.11 0 0 0-2.117-2.117z" style="paint-order:stroke markers fill"/><rect width="3.175" height=".529" x="3.704" y="5.02" fill="#dd641e" ry="0" style="paint-order:stroke markers fill"/><rect width="3.175" height=".529" x="3.7" y="-5.556" fill="#dd641e" ry="0" style="paint-order:stroke markers fill" transform="rotate(90)"/><rect width="3.175" height=".529" x="10.319" y="7.408" fill="#fff6e8" ry="0" style="paint-order:stroke markers fill"/><rect width="3.175" height=".529" x="10.319" y="8.996" fill="#fff6e8" ry="0" style="paint-order:stroke markers fill"/><rect width="3.175" height=".529" x="3.704" y="11.64" fill="#dd641e" ry="0" style="paint-order:stroke markers fill"/></g></g>
+</svg>

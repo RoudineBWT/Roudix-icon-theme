@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc3489" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc3489" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc3489" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc3489" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc3489" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc3489" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc3489)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc3489)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(0.53125)"><rect style="opacity:0.2" width="52" height="52" x="-59" y="-58" rx="2.5" ry="2.5" transform="matrix(0,-1,-1,0,0,0)"/> <rect style="fill:#af521a" width="52" height="52" x="-58" y="-58" rx="2.5" ry="2.5" transform="matrix(0,-1,-1,0,0,0)"/> <g style="opacity:0.40" transform="matrix(2,0,0,2,2e-4,0)"> <rect width="11" height="6" x="4" y="22" rx="1.25" ry="1.25"/> <rect width="11" height="6" x="17" y="22" rx="1.25" ry="1.25"/> <rect width="4" height="1" x="24" y="7"/> <rect width="4" height="1" x="24" y="9"/> <rect width="4" height="1" x="24" y="11"/> <rect width="4" height="1" x="24" y="13"/> <rect width="4" height="1" x="24" y="15"/> <rect width="4" height="1" x="24" y="17"/> </g> <path style="fill:#fff6e8;opacity:0.1" d="M 8.5 6 C 7.115 6 6 7.115 6 8.5 L 6 9.5 C 6 8.115 7.115 7 8.5 7 L 55.5 7 C 56.885 7 58 8.115 58 9.5 L 58 8.5 C 58 7.115 56.885 6 55.5 6 L 8.5 6 z"/></g></g>
+</svg>

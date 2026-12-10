@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc2594" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc2594" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc2594" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc2594" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc2594" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc2594" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc2594)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc2594)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(0.53125)"><path d="m13 12h17l5 8 7-8h18l-18 21 12 21h-19l-5-8-6 8h-20l19-22z" style="opacity:.2"/> <path d="m13 11h17l5 8 7-8h18l-18 21 12 21h-19l-5-8-6 8h-20l19-22z" style="fill:#ff8c42"/> <path d="m13 11 0.5 1h16.5l5 8 7-8h17.142578l0.857422-1h-18l-7 8-5-8h-17zm9.683594 20.367188-18.683594 21.632812h0.8632812l18.136719-21-0.316406-0.632812zm19.660156 1.232421-0.34375 0.400391 11.427734 20h0.572266l-11.65625-20.400391z" style="fill:#fff1dc;opacity:.1"/> <circle cx="47" cy="48" r="15" style="opacity:.2"/> <circle cx="47" cy="47" r="15" style="fill:#e0661a"/> <path d="m43 40v6 2h5v6h3v-6-3-5h-3v5h-2v-5h-3z" style="fill:#fff1dc"/></g></g>
+</svg>

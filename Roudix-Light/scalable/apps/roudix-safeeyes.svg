@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc2166" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc2166" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc2166" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc2166" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc2166" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc2166" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc2166)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc2166)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(2.00791)"><circle cx="8.466" cy="8.47" r="7.144" fill="#ffe6c2" style="paint-order:stroke markers fill"/><path fill="#f37e35" d="M32.154 16.002V32.25l11.104 11.104A16 16 0 0 0 48 32a16 16 0 0 0-15.846-15.998" opacity=".35" style="paint-order:stroke fill markers" transform="scale(.26458)"/><path fill="#8d461a" d="M8.202 4.23h.529v4.233h-.529z" style="paint-order:stroke markers fill"/><path fill="#f37e35" d="m8.654 8.464 4.116 4.116-.188.187-4.116-4.116z" style="paint-order:stroke markers fill"/><circle cx="8.467" cy="8.46" r=".265" fill="#8d461a" style="paint-order:stroke markers fill"/><g fill="#e26b24" stroke-width="0"><circle cx="8.466" cy="2.646" r=".265" style="paint-order:stroke fill markers"/><circle cx="8.466" cy="14.287" r=".265" style="paint-order:stroke fill markers"/><circle cx="8.466" cy="-14.287" r=".265" style="paint-order:stroke fill markers" transform="rotate(90)"/><circle cx="8.466" cy="-2.646" r=".265" style="paint-order:stroke fill markers" transform="rotate(90)"/></g></g></g>
+</svg>

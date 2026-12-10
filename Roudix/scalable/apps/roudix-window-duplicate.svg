@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc3587" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc3587" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc3587" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc3587" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc3587" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc3587" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc3587)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc3587)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(0.53125)"><path fill="#ffddaa" d="m62 17.998-59.996.004v31.154A5.985 5.985 0 0 0 8 55h48c3.324 0 6-2.676 6-6z"/><path fill="#ca5c19" d="M8 9c-3.324 0-6 2.676-6 6v2.998h60V15c0-3.324-2.676-6-6-6z"/><rect width="3.001" height="3.001" x="53.502" y="12" opacity=".35" paint-order="stroke markers fill" ry="1.5"/><rect width="3.001" height="3.001" x="47.5" y="12" opacity=".35" paint-order="stroke markers fill" ry="1.5"/><rect width="3.001" height="3.001" x="41.501" y="12" opacity=".35" paint-order="stroke markers fill" ry="1.5"/><rect width="30" height="27" x="20" y="22" fill="#fff1dc" rx="4" ry="4"/><path fill="#e86f24" d="M24 22c-2.216 0-4 1.784-4 4v5h29.998v-5.037A3.99 3.99 0 0 0 46 22z" style="paint-order:stroke markers fill"/><rect width="3.001" height="3.001" x="44" y="25" opacity=".35" ry="1.5" style="paint-order:stroke markers fill"/><rect width="3.001" height="3.001" x="38" y="25" opacity=".35" ry="1.5" style="paint-order:stroke markers fill"/><rect width="3.001" height="3.001" x="32" y="25" opacity=".35" ry="1.5" style="paint-order:stroke markers fill"/></g></g>
+</svg>

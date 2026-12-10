@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc34" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc34" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc34" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc34" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc34" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc34" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc34)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc34)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7.431 3.518) scale(0.50980)"><path d="m11 18v28h4v4h-4v4h-4v6h51v-5h-4v-5h-4v-4h4v-28z" style="fill:#884419"/> <path d="m15 23v24h35v-24zm5 6h8v4h-8zm17 0h8v4h-8zm-22 22v5h3v5h27v-6h5v-4z" style="opacity:.2"/> <path d="m15 22v24h35v-24zm5 6h8v4h-8zm17 0h8v4h-8zm-22 22v5h3v5h27v-6h5v-4z" style="fill:#df6721"/> <path d="m11 18v1h43v-1h-43zm0 32v1h4v-1h-4zm39 0v1h4v-1h-4zm-43 4v1h4v-1h-4zm47 1v1h4v-1h-4z" style="fill:#df6721;opacity:.1"/> <path d="m7 4c-1.662 0-3 1.338-3 3v1c0-1.662 1.338-3 3-3h51c1.662 0 3 1.338 3 3v-1c0-1.662-1.338-3-3-3h-51z" style="fill:#df6721;opacity:.2"/></g></g>
+</svg>

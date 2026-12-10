@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc42" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc42" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc42" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc42" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc42" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc42" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc42)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc42)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(1.514 0.562) scale(0.70270)"><path style="opacity:.2" d="m37.220703 14.841797c-3.923828 0.095703-6.220703 3.158203-6.220703 3.158203s-2 7-5 10-9 5-9 5-3 1-3 5c0 6 4 7 7 7s5-1 9 0c5.901146 1.475287 11 6 11 6s7 2 9-4c1-3-3-8-3-8s-4-3.90098-4-9c0-3 2-5 2-9 0-2-1-5-6-6-0.625-0.125-1.21875-0.171875-1.779297-0.158203zm-3.220703 13.158203c3.865993 0 7 3.134007 7 7s-3.134007 7-7 7-7-3.134007-7-7 3.134007-7 7-7z"/> <path style="fill:#fff1dc" d="m37.220703 13.841797c-3.923828 0.095703-6.220703 3.158203-6.220703 3.158203s-2 7-5 10-9 5-9 5-3 1-3 5c0 6 4 7 7 7s5-1 9 0c5.901146 1.475287 11 6 11 6s7 2 9-4c1-3-3-8-3-8s-4-3.90098-4-9c0-3 2-5 2-9 0-2-1-5-6-6-0.625-0.125-1.21875-0.171875-1.779297-0.158203zm-3.220703 13.158203c3.865993 0 7 3.134007 7 7s-3.134007 7-7 7-7-3.134007-7-7 3.134007-7 7-7z"/></g></g>
+</svg>

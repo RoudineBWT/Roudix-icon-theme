@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc2013" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc2013" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc2013" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc2013" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc2013" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc2013" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc2013)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc2013)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(0.53125)"><circle style="opacity:0.2" cx="32" cy="33" r="28"/> <circle style="fill:#ad511a" cx="32" cy="32" r="28"/> <path style="opacity:0.2" d="m 19,11 a 2.0002,2.0002 0 0 0 -2,2 v 40 a 2.0002,2.0002 0 0 0 2,2 h 26 a 2.0002,2.0002 0 0 0 2,-2 V 13 a 2.0002,2.0002 0 0 0 -2,-2 z m 2,4 h 7 15 V 40 51 H 32 21 V 40 22 Z m 0,7 a 7,7 0 0 0 7,7 7,7 0 0 0 7,-7 7,7 0 0 0 -7,-7 7,7 0 0 0 -7,7 z m 0,18 c 0,6.051437 4.948563,11 11,11 6.051437,0 11,-4.948563 11,-11 0,-6.051437 -4.948563,-11 -11,-11 -6.051437,0 -11,4.948563 -11,11 z m 11,-7 c 3.889679,0 7,3.110321 7,7 0,3.889679 -3.110321,7 -7,7 -3.889679,0 -7,-3.110321 -7,-7 0,-3.889679 3.110321,-7 7,-7 z"/> <path style="fill:none;stroke:#fff6e8;stroke-width:4;stroke-linecap:round;stroke-linejoin:round" d="M 19,12 H 45 V 52 H 19 Z"/> <circle style="fill:none;stroke:#fb873e;stroke-width:4;stroke-linecap:round;stroke-linejoin:round" cx="32" cy="39" r="9"/> <circle style="fill:#fff6e8" cx="28" cy="21" r="7"/> <path style="fill:#fff6e8;opacity:0.1" d="M 32 4 A 28 28 0 0 0 4 32 A 28 28 0 0 0 4.0351562 32.5 A 28 28 0 0 1 32 5 A 28 28 0 0 1 59.982422 32.251953 A 28 28 0 0 0 60 32 A 28 28 0 0 0 32 4 z"/></g></g>
+</svg>

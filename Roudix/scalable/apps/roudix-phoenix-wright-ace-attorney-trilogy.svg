@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc2492" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc2492" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc2492" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc2492" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc2492" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc2492" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc2492)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc2492)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(9.143 7.382) scale(0.46429)"><path style="fill:#fff1dc" d="m 19.4,9 c -1.043498,0 -1.4,3.4 -1.4,3.4 0,0 -2.885155,0.6331 -4,1.6 -0.788315,0.683703 -1.6,2 -1.6,2 H 8.2 c 0,1.4 2.8,5 2.8,5 l -1,1 1,1.6 c 0,0 -0.178586,0.968856 0,1.4 0.252559,0.609729 0.934969,0.743246 1,1.4 -1.4,1.4 -2,4.6 -2,4.6 l 2,2 0.4,1.8 C 12.818757,36.684408 16.6,43 16.6,43 16.6,43 11,39 4,36.328516 V 57.2 C 4,58.7512 5.2488,60 6.8,60 h 50.4 c 1.081788,0 2.005227,-0.615661 2.471875,-1.509375 L 47,54 v -1 l -5,-6 h -1 c 0,0 -3.216604,-5.054245 -3.4,-8 -0.147858,-2.374945 1.4,-7 1.4,-7 8.4,-1.4 14,-7 14,-7 0,0 -4,1.6 -11,3 9.8,-4.2 14,-9 14,-9 0,0 -7.6,3 -16,3 8.4,-4.2 16,-5 16,-5 0,0 -7.2,-1.4 -17,0 5.6,-1.4 15,-3 15,-3 0,0 -15,-5 -34.6,-5 z m 0,23 c 3.030042,0.483349 5.561762,1.391709 5.6,4.2 0.03759,2.760149 -1.4,4.2 -4.2,5.6 -0.834799,0.417399 -2.8,0 -2.8,0 -1.545776,-4.353775 -4,-8.4 -4,-8.4 0,0 3.444821,-1.711888 5.4,-1.4 z"/></g></g>
+</svg>

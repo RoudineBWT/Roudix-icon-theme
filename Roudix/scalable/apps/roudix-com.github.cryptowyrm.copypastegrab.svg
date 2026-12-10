@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc1119" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc1119" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc1119" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc1119" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc1119" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc1119" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc1119)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc1119)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(8.000 7.400) scale(0.50000)"><path fill="#fff1dc" d="M26.039 24c-.046.031-.055 15.936-.01 15.986.017.018.066.018.108 0s2.784-1.573 6.095-3.457v.002C40.17 32.015 40 32.114 40 32.023c0-.085-13.893-8.07-13.961-8.023M12 6.26a7.9 7.9 0 0 0-3 1.492V10h3zm40 0V10h3V7.752a7.95 7.95 0 0 0-3-1.492M9 12v5h3v-5zm43 0v5h3v-5zM9 19v5h3v-5zm43 0v5h3v-5zM9 26v5h3v-5zm43 0v5h3v-5zM9 33v5h3v-5zm43 0v5h3v-5zM9 40v5h3v-5zm43 0v5h3v-5zM9 47v5h3v-5zm43 0v5h3v-5zM9 54v2.248a7.95 7.95 0 0 0 3 1.492V54zm43 0v3.74a7.9 7.9 0 0 0 3-1.492V54z"/></g></g>
+</svg>

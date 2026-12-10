@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgt289" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="sht289" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glt289" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbt289" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="fot289" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgt289" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgt289)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#sht289)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(-2.406 -2.600) scale(3.07092)"><defs><linearGradient id="i289_a" x1="32" x2="58" y1="32" y2="32" gradientTransform="matrix(-.26458 0 0 .26458 16.933 0)" gradientUnits="userSpaceOnUse"><stop offset="0"/><stop offset="1" stop-opacity="0"/></linearGradient></defs><path fill="url(#i289_a)" fill-rule="evenodd" d="M8.466 1.587v13.758h-6.17a.706.706 0 0 1-.709-.707V2.296c0-.393.316-.708.708-.708z" opacity=".1" style="paint-order:fill markers stroke"/><g transform="matrix(0 -1 1 0 0 -280.07)"><g fill="#df6721"><rect width="8.467" height=".529" x="-292.77" y="5.821" opacity=".6" ry=".265" style="paint-order:stroke markers fill"/><circle cx="-286.95" cy="6.086" r="1.058" style="paint-order:stroke markers fill"/><rect width="8.467" height=".529" x="-292.77" y="10.319" opacity=".6" ry=".265" style="paint-order:stroke markers fill"/></g><circle cx="-290.39" cy="10.584" r="1.587" opacity=".25" style="paint-order:markers stroke fill"/><circle cx="-290.39" cy="10.584" r="1.058" fill="#df6721" style="paint-order:markers stroke fill"/></g></g></g>
+</svg>

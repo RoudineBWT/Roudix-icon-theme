@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc46" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc46" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc46" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc46" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc46" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc46" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc46)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc46)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(0.889 0.289) scale(0.72222)"><path d="m36 25.001953v22h5v-15c3-3 9-2 9-2v-5s-6 0-9 2v-2z" style="opacity:.2"/> <path d="m36 24.001953v22h5v-15c3-3 9-2 9-2v-5s-6 0-9 2v-2z" style="fill:#ffad60"/> <path d="m14 19v28h8s10 0 10-8c0-3.435962-1.846395-5.38949-3.951172-6.507812 1.121368-1.184026 1.951172-2.921289 1.951172-5.492188 0-8-8-8-8-8h-2zm6 4h2s2 0 2 4-2 4-2 4h-2zm0 12h2s4 0 4 4-4 4-4 4h-2z" style="opacity:.2"/> <path d="m14 18v12 4 12h6 2s10 0 10-8c0-3.435962-1.846395-5.38949-3.951172-6.507812 1.121368-1.184026 1.951172-2.921289 1.951172-5.492188 0-8-8-8-8-8h-2-6zm6 4h2s2 0 2 4-2 4-2 4h-2v-8zm0 12h2s4 0 4 4-4 4-4 4h-2v-8z" style="fill:#ffad60"/></g></g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc2270" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc2270" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc2270" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc2270" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc2270" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc2270" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc2270)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc2270)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(0.53125)"><path d="m7 6v3l4 2v6h7v-6l-6-5zm25 2v13l-3 4-5-5h-6l5 5-5 11-14 3v9h8l9-9h3l3 2v3l-3 3v8l5 3v-3h3v-11l3-3 11 17h8v-8l-14-12v-5c9-3 15-3 15-3l5-2v-3h-11c-3 3-8 3-8 3l-3-3v-17z" style="opacity:.2"/> <path d="m7 5v3l4 2v6h7v-6l-6-5zm25 2v13l-3 4-5-5h-6l5 5-5 11-14 3v9h8l9-9h3l3 2v3l-3 3v8l5 3v-3h3v-11l3-3 11 17h8v-8l-14-12v-5c9-3 15-3 15-3l5-2v-3h-11c-3 3-8 3-8 3l-3-3v-17z" style="fill:#d9601a"/> <path d="m7 5v1h5l6 5v-1l-6-5h-5zm25 2v1h6v-1h-6zm-14 12 1 1h5l5 5 3-4v-1l-3 4-5-5h-6zm20 5v1l3 3s5 0 8-3h11v-1h-11c-3 3-8 3-8 3l-3-3zm-15.3125 0.6875-4.6875 10.3125-14 3v1l14-3 5-11-0.3125-0.3125zm17.3125 12.3125v1l14 12v-1l-14-12zm-13 6-3 3v1l3-3v-1z" style="fill:#fff6e8;opacity:.2"/></g></g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc3667" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc3667" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc3667" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc3667" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc3667" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc3667" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc3667)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc3667)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(4.810 3.590) scale(0.61905)"><g style="opacity:0.2;fill:none;stroke:#6b3818;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" transform="matrix(1.9986202,0,0,1.9990597,0.00712169,1.0144593)"> <path style="stroke:#6b3818;stroke-width:2.00116062" d="m 6.000579,12.998633 7.505178,0 L 6.5009241,22 14.506447,22.0029"/> <path style="stroke:#6b3818" d="m 25,22 c 0,0 -8.0377,0.3149 -8,-6 0.03774,-6.3149 8,-6 8,-6"/> </g> <g style="fill:none;stroke:#b3531a;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" transform="matrix(1.9986202,0,0,1.9990597,0.00712169,0.01495753)"> <path d="m 6.000579,12.998633 7.505178,0 L 6.5009241,22 l 8.0055229,0.0029"/> <path d="m 25,22 c 0,0 -8.0377,0.3149 -8,-6 0.03774,-6.3149 8,-6 8,-6"/> </g></g></g>
+</svg>

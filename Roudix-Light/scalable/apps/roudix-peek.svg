@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc3095" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc3095" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc3095" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc3095" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc3095" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc3095" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc3095)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc3095)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(6.667 5.796) scale(0.54167)"><rect style="opacity:0.2" width="48" height="36" x="8" y="21"/> <rect style="fill:#b1531a" width="48" height="36" x="8" y="20"/> <circle style="opacity:0.2" cx="52" cy="13" r="3"/> <circle style="fill:#994b1a" cx="52" cy="12" r="3"/> <g style="opacity:0.2;fill:none;stroke:#6b3818;stroke-width:3;stroke-linecap:round" transform="translate(0,1)"> <path d="M 14.5,42.5 V 49.5 H 21.5"/> <path d="M 49.5,42.5 V 49.5 H 42.5"/> <path d="M 49.5,33.5 V 26.5 H 42.5"/> <path d="M 14.5,33.5 V 26.5 H 21.5"/> </g> <g style="fill:none;stroke:#df6721;stroke-width:3;stroke-linecap:round"> <path d="M 14.5,42.5 V 49.5 H 21.5"/> <path d="M 49.5,42.5 V 49.5 H 42.5"/> <path d="M 49.5,33.5 V 26.5 H 42.5"/> <path d="M 14.5,33.5 V 26.5 H 21.5"/> </g> <rect style="opacity:0.2" width="16" height="3" x="24" y="12" rx="1.4" ry="1.4"/> <rect style="fill:#d35e1a" width="16" height="3" x="24" y="11" rx="1.4" ry="1.4"/></g></g>
+</svg>

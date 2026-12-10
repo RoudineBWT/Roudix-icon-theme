@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc2534" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc2534" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc2534" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc2534" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc2534" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc2534" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc2534)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc2534)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(8.739 5.878) scale(0.56522)"><path style="fill:#df6721" d="M 37.668,9.6152 34.689,14.127 A 13,13 0 0 0 33,14 13,13 0 0 0 28.018,14.996 L 23.98,11.416 25.066,16.723 A 13,13 0 0 0 22.238,19.752 44,44 0 0 0 7,17 44,44 0 0 0 4,17.15 V 19.225 A 43,43 0 0 1 8,19 43,43 0 0 1 50.92,60 H 50.949 A 44,44 0 0 0 42.801,35.49 13,13 0 0 0 44.973,32.035 L 50.424,31.707 45.871,28.701 A 13,13 0 0 0 46,27 13,13 0 0 0 45.025,22.074 L 48.623,18.02 43.309,19.107 A 13,13 0 0 0 37.992,15.008 Z M 33,16 A 11,11 0 0 1 44,27 11,11 0 0 1 41.551,33.893 44,44 0 0 0 24.113,20.541 11,11 0 0 1 33,16 Z"/> <path style="fill:#df6721;opacity:0.1" d="M 6.8008 4 C 5.2496 4 4 5.2496 4 6.8008 L 4 7.8008 C 4 6.2496 5.2496 5 6.8008 5 L 57.199 5 C 58.75 5 60 6.2496 60 7.8008 L 60 6.8008 C 60 5.2496 58.75 4 57.199 4 L 6.8008 4 z"/></g></g>
+</svg>

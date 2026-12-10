@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc3207" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc3207" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc3207" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc3207" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc3207" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc3207" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc3207)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc3207)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(5.091 4.491) scale(0.59091)"><path fill="#a8501a" d="M10 34h20v20H10zm24 0h20v20H34zm0-24h20v20H34zm-24 0h20v20H10z"/><path fill="#df6721" d="M44 14v2H20a3.98 3.98 0 0 0-3.132 1.512A4 4 0 0 0 16 20v10a4 4 0 0 0 .06.68 4 4 0 0 0 .374 1.132A4 4 0 0 0 20 34h22a2 2 0 0 1 .98.26 2 2 0 0 1 .388.284A2 2 0 0 1 44 36v6a2 2 0 0 1-2 2H20v-2l-6 4 6 4v-2h24a3.98 3.98 0 0 0 2.872-1.214 4 4 0 0 0 .984-1.716A4 4 0 0 0 48 44V34a4 4 0 0 0-.06-.68 4 4 0 0 0-.374-1.132A4 4 0 0 0 44 30H22a2 2 0 0 1-.98-.26 2 2 0 0 1-.388-.284A2 2 0 0 1 20 28v-6a2 2 0 0 1 2-2h22v2l6-4z"/></g></g>
+</svg>

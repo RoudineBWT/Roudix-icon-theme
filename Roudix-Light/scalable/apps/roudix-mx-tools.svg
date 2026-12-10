@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc2722" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc2722" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc2722" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc2722" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc2722" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc2722" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc2722)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc2722)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(6.125 6.067) scale(0.54167)"><path style="opacity:0.2" d="M 20,13 C 19.127,13 18.26,13.15 17.434,13.434 L 23,19 V 24 H 18 L 12.432,18.432 C 12.148,19.258 12.003,20.126 12,21 12,25.418 15.582,29 20,29 20.734,28.997 21.464,28.893 22.17,28.691 L 29.041,36.422 26.811,39.045 24,36 9,53 H 53 L 43,41 41.842,42.322 34.627,34.205 43.234,24.078 49,26 V 28 L 51,30 57,24 55,22 H 52 V 20 L 46,15 H 36 C 36,15 40.913,15.194 42,17 L 41.135,22.195 32.734,32.076 26.732,25.322 C 27.56,24.033 28,22.532 28,21 28,16.582 24.418,13 20,13 Z M 30.934,38.551 38.094,46.605 36,49 28.738,41.133 Z"/> <path style="fill:#df6721" d="M 20,12 C 19.127,12 18.26,12.15 17.434,12.434 L 23,18 V 23 H 18 L 12.432,17.432 C 12.148,18.258 12.003,19.126 12,20 12,24.418 15.582,28 20,28 20.734,27.997 21.464,27.893 22.17,27.691 L 29.041,35.422 26.811,38.045 24,35 9,52 H 53 L 43,40 41.842,41.322 34.627,33.205 43.234,23.078 49,25 V 27 L 51,29 57,23 55,21 H 52 V 19 L 46,14 H 36 C 36,14 40.913,14.194 42,16 L 41.135,21.195 32.734,31.076 26.732,24.322 C 27.56,23.033 28,21.532 28,20 28,15.582 24.418,12 20,12 Z M 30.934,37.551 38.094,45.605 36,48 28.738,40.133 Z"/></g></g>
+</svg>

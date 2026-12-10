@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgt152" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="sht152" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glt152" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbt152" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="fot152" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgt152" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgt152)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#sht152)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(4.190 3.590) scale(0.61905)"><rect width="42" height="42" x="11" y="11" fill="#9e4a17" rx="3" ry="3"/><path fill="#ffd495" d="M16 17.6v1.6h1.6v9.6H16v1.6h8v-1.6h1.6v-9.6H24v-1.6zm12.8 0v1.6h-1.6v9.6h1.6v1.6h6.4v-1.6h1.6v-9.6h-1.6v-1.6zm11.2 0v1.6h-1.6v3.2H40V24h3.2v1.6h1.6v3.2h-3.2v-3.2h-3.2v3.2H40v1.6h6.4v-1.6H48v-3.2h-1.6V24h-1.6v-1.6h-3.2v-3.2h3.2v3.2H48v-3.2h-1.6v-1.6zm-19.2 1.6h1.6v9.6h-1.6zm9.6 0h3.2v9.6h-3.2zM16 33.6v1.6h1.6v9.6H16v1.6h8v-1.6h1.6V40H24v-1.6h1.6v-3.2H24v-1.6zm12.8 0v1.6h-1.6v9.6h1.6v1.6h6.4v-1.6h1.6v-9.6h-1.6v-1.6zm8 0v1.6h1.6v3.2H40v3.2h-1.6v3.2h-1.6v1.6H40v-1.6h1.6v-1.6h1.6v1.6h1.6v1.6H48v-1.6h-1.6v-3.2h-1.6v-3.2h1.6v-3.2H48v-1.6h-3.2v1.6h-1.6v1.6h-1.6v-1.6H40v-1.6zm-16 1.6h1.6v3.2h-1.6zm9.6 0h3.2v9.6h-3.2zM20.8 40h1.6v4.8h-1.6z"/></g></g>
+</svg>

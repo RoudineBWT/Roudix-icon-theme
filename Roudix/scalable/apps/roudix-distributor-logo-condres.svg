@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc1556" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc1556" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc1556" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc1556" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc1556" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc1556" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc1556)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc1556)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(9.143 8.311) scale(0.46429)"><path d="M 4.4023438 4.8046875 C 4.1523531 5.1385259 4 5.5489962 4 6 L 4 58 C 4 59.108 4.892 60 6 60 L 32 60 L 4.4023438 4.8046875 z " style="fill:#ffbb6c"/> <path d="m59.597656 4.8046875-27.597656 55.195312h26c1.108 0 2-0.892 2-2v-52c0-0.4510038-0.152353-0.8614741-0.402344-1.1953125z" style="fill:#e76e22"/> <path d="m6 4c-1.108 0-2 0.892-2 2v1c0-1.108 0.892-2 2-2h52c1.108 0 2 0.892 2 2v-1c0-1.108-0.892-2-2-2h-52z" style="fill:#fff1dc;opacity:.2"/> <path d="m 4.453125,5.744141 c -0.01659,0.02042 -0.035,0.03947 -0.05078,0.06055 L 32,61 59.597656,5.804688 c -0.01578,-0.02108 -0.0342,-0.04013 -0.05078,-0.06055 L 32,51 Z" style="opacity:.2"/> <path d="M 4.453125 4.7441406 C 4.4365392 4.7645566 4.4181264 4.7836113 4.4023438 4.8046875 L 32 60 L 59.597656 4.8046875 C 59.581874 4.7836113 59.563461 4.7645566 59.546875 4.7441406 L 32 50 L 4.453125 4.7441406 z " style="fill:#fff1dc"/></g></g>
+</svg>

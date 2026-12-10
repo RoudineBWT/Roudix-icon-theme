@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc1540" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc1540" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc1540" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc1540" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc1540" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc1540" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc1540)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc1540)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(2.00791)"><path fill="#e9732b" fill-rule="evenodd" d="M8.467 1.588c-3.528 0-6.703 6.702-7.056 9.524-.44 3.518 4.939 4.234 7.056 4.234s7.495-.716 7.055-4.234c-.353-2.822-3.528-9.524-7.055-9.524"/><path fill="#fff6e8" d="M9.464 12.711c.915-2.289 1.094-5.248.44-7.294-.172-.538-.25-.413-.555.885-.462 1.959-1.529 4.314-2.523 5.57-.275.346-.479.693-.453.77.087.262 1.176.573 2.031.58l.852.007zm3.184-3.657c0-1.148-.442-2.226-1.212-2.96q-.52-.495-.422-.241c.447 1.148.86 2.764.993 3.888l.16 1.343.24-.553c.163-.372.241-.854.241-1.477m-7.391.5c.955-.711 1.937-1.693 2.548-2.547.886-1.24 1.321-2.244.972-2.244-.067 0-.502.283-.965.63-.464.346-1.36.896-1.99 1.222-1.134.586-1.15.601-1.345 1.254-.28.941-.248 2.153.056 2.153.053 0 .379-.21.724-.468"/></g></g>
+</svg>

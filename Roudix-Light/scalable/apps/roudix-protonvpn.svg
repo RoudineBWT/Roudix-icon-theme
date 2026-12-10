@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc1306" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc1306" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc1306" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc1306" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc1306" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc1306" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc1306)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc1306)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(2.105 0.821) scale(0.68421)"><path fill="#ce5c1a" d="m13.76 22.124 13.38 23.832.286.36c.565.516 1.507.423 2.023-.21l1.383-1.96 10.152-15.688c.498-.732.5-1.594.133-2.259l-.005-.007c-.314-.563-.89-.984-1.665-1.053l-25.534-2.864z"/><path fill="#ffa559" d="M50.624 21.65q.046.075.089.15c-.016-.029-.027-.06-.044-.088q-.021-.033-.045-.063zm.126.227L41.117 26.2c.366.664.365 1.526-.133 2.258L30.832 44.147l-1.384 1.96c-.615.754-1.846.754-2.307-.151l1.384 2.414c.307.452.616.754.923 1.056 1.692 1.358 4.46 1.206 5.844-.905L50.52 25.744c.86-1.228.838-2.687.23-3.867" opacity=".5"/><path fill="#ee7930" d="M17.01 16.377c-2.91.126-4.837 3.2-3.251 5.745l.153.153 25.534 2.864c.78.07 1.358.494 1.67 1.06l9.64-4.325a4.01 4.01 0 0 0-3.16-2.165L17.605 16.39a4 4 0 0 0-.595-.014z" opacity=".5"/></g></g>
+</svg>

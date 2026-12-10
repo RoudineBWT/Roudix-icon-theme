@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc2566" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="shc2566" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc2566" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbc2566" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="foc2566" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgc2566" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc2566)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc2566)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(9.143 5.757) scale(0.46429)"><path d="M 4 46 L 4 57.199219 C 4 58.750418 5.2495813 60 6.8007812 60 L 57.199219 60 C 58.750419 60 60 58.750418 60 57.199219 L 60 46 L 4 46 z " style="fill:#af521a"/> <path d="m4 46v1h56v-1h-56z" style="fill:#fff6e8;opacity:.1"/> <rect x="27" y="26" width="10" height="21" style="opacity:.2"/> <rect x="27" y="25" width="10" height="21" style="fill:#de6620"/> <path d="m32 22 5-5h-10z" style="opacity:.2"/> <path d="m32 21 5-5h-10z" style="fill:#fff6e8"/> <path d="m27 25v1h10v-1h-10z" style="fill:#fff6e8;opacity:.2"/> <path d="M 6.8007812 4 C 5.2495813 4 4 5.2495817 4 6.8007812 L 4 7.8007812 C 4 6.2495817 5.2495813 5 6.8007812 5 L 57.199219 5 C 58.750419 5 60 6.2495817 60 7.8007812 L 60 6.8007812 C 60 5.2495817 58.750419 4 57.199219 4 L 6.8007812 4 z " style="fill:#fff6e8;opacity:.1"/></g></g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc3176" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc3176" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc3176" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc3176" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc3176" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc3176" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc3176)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc3176)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(5.511 5.200) scale(0.57778)"><path fill="#9e4917" d="m31.376 15.22-10 8L21 24v11.52l-9.626 7.7 1.25 1.56L22 37.28l9.376 7.5 1.248-1.56L23 35.52V24.48l9-7.2 9 7.2V36l.376.78 10 8 1.25-1.56L43 35.52V24l-.376-.78-10-8z"/><rect width="12" height="12" x="26" y="9" fill="#f27c31" rx="1.5"/><rect width="12" height="12" x="16" y="23" fill="#f07a2f" rx="1.5"/><rect width="12" height="12" x="36" y="23" fill="#f07a2f" rx="1.5"/><g fill="#f07a2f"><rect width="12" height="12" x="42" y="42" rx="1.5"/><rect width="12" height="12" x="26" y="42" rx="1.5"/><rect width="12" height="12" x="10" y="42" rx="1.5"/></g></g></g>
+</svg>

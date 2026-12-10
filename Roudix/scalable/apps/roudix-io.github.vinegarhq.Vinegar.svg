@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc2176" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc2176" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc2176" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc2176" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc2176" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc2176" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc2176)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc2176)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(0.53125)"><rect style="opacity:0.2" width="28" height="8" x="18" y="53" rx="13.735" ry="3.893"/> <path style="opacity:0.2" d="M 12.02,11 C 12.009,11.332 12,11.664 12,12 12,25.85 20.92,37 32,37 43.08,37 52,25.85 52,12 52,11.664 51.99,11.332 51.98,11 Z"/> <rect style="fill:#f47f34" width="4" height="20" x="30" y="32"/> <rect style="fill:#f47f34" width="28" height="8" x="18" y="52" rx="13.735" ry="3.893"/> <path style="fill:#f47f34" d="M 20,53.865 32,49 44,53.865 Z"/> <path style="fill:#ffc272" d="M 17.2,10 C 17.2,22.41 24.692,32.4 34,32.4 43.308,32.4 50.8,22.41 50.8,10 Z"/> <path style="fill:#f47f34" d="M 12.02,10 C 12.009,10.332 12,10.664 12,11 12,24.85 20.92,36 32,36 43.08,36 52,24.85 52,11 52,10.664 51.99,10.332 51.98,10 Z"/> <path style="fill:#ffc272" d="M 16,12 C 16,23.08 23.136,32 32,32 40.864,32 48,23.08 48,12 Z"/> <ellipse style="fill:#ffc272" cx="32" cy="10" rx="20" ry="6"/> <path style="fill:#bc5719" d="M 33,18 A 23,23 0 0 0 21.472,21.156 C 23.508,25.242 27.45,28 32,28 36.876,28 41.052,24.832 42.934,20.258 A 23,23 0 0 0 33,18 Z"/> <path style="fill:none;stroke:#fff1dc;stroke-width:4;stroke-linecap:round" d="M 17,12 C 17,12 22,14 32,14 42,14 47,12 47,12"/> <path style="fill:#fff1dc;opacity:0.2" d="M 32 4 A 20 6 0 0 0 12 10 A 20 6 0 0 0 12.102 10.5 A 20 6 0 0 1 32 5 A 20 6 0 0 1 51.91 10.441 A 20 6 0 0 0 52 10 A 20 6 0 0 0 32 4 z"/></g></g>
+</svg>

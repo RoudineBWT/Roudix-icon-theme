@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgt165" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="sht165" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glt165" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbt165" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="fot165" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgt165" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgt165)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#sht165)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(2.105 1.505) scale(0.68421)"><g transform="matrix(.8 0 0 .8 6.4 6)" fill-rule="evenodd"> <path d="m32 9c-0.115-4.6e-4 -4.5913 1.9408-10.059 4.3145l-9.9414 4.3164v15.441c0 14.46 16.28 22.928 20 22.928s20-8.4681 20-22.928v-15.441l-9.9414-4.3164c-5.4673-2.3737-9.9436-4.3149-10.059-4.3145z" fill="#fff1dc"/> <path d="m32 20c-3.4354 0-6.0526 1.4222-6 3.332 0.0289 1.0469 0 3.7578 0 3.7578 0 0.8924 0.0443 1.9102-1.0566 1.9102-0.9159 0-1.9434 1.041-1.9434 2.2871v10.44c0 0.7016 0.8783 2.2474 2.4766 2.2734h12.887c1.521 0.0263 2.6367-1.1333 2.6367-2.2734v-10.44c0-1.253-0.9975-2.2871-2.0957-2.2871-0.9068 0-0.9043-1.0306-0.9043-1.9102v-3.7578c0-2.0832-2.5646-3.332-6-3.332zm0 3c1.9286 0.02 3 0.694 3 1.666v4.334h-6v-4.334c0-0.8613 1.0714-1.686 3-1.666z" fill="#e36a1e" stop-color="#2e1d12"/> </g></g></g>
+</svg>

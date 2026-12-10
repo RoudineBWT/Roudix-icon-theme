@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgc641" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#211a15"/></linearGradient>
+    <linearGradient id="shc641" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glc641" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="gbc641" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc878"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="foc641" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb468"/><stop offset="1" stop-color="#ff8c42"/></linearGradient>
+    <linearGradient id="pgc641" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#1c1511"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgc641)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#shc641)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="7" y="6.5" width="34" height="34"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(7 6.5) scale(2.00791)"><g transform="translate(-2.331 -351.86)scale(1.2455)"><path fill="#cf5f19" d="M8.306 283.776c-1.411 0-2.547.811-2.547 1.82v.793h-.794c-1.007 0-1.819 1.136-1.819 2.546v.728c0 1.41.812 2.547 1.82 2.547h6.614v-6.615c0-1.008-1.136-1.819-2.547-1.819z" overflow="visible"/><path fill="#ffbd6e" d="M9.033 294.822c1.411 0 2.547-.81 2.547-1.819v-.793h.794c1.007 0 1.819-1.136 1.819-2.547v-.728c0-1.41-.812-2.546-1.82-2.546h-.793v1.455c0 .806-.65 1.455-1.455 1.455h-2.91s-1.456 0-1.456 1.456v2.248c0 1.008 1.136 1.82 2.547 1.82z" overflow="visible"/><circle cx="7.611" cy="285.33" r=".529" fill="#fff1dc" overflow="visible"/><circle cx="9.744" cy="293.52" r=".546" fill="#fff1dc" overflow="visible"/></g></g></g>
+</svg>

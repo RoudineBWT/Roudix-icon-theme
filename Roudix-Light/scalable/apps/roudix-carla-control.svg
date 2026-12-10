@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="48" height="48">
+  <defs>
+    <linearGradient id="bgt79" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+    <linearGradient id="sht79" x1="24" y1="3" x2="24" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="glt79" x1="0" y1="0" x2="0" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="gbt79" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0661a"/><stop offset="1" stop-color="#c98a1e"/></linearGradient>
+    <linearGradient id="fot79" x1="0" y1="17" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4a95a"/><stop offset="1" stop-color="#e0661a"/></linearGradient>
+    <linearGradient id="pgt79" x1="8" y1="5" x2="40" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbf5ee"/><stop offset="1" stop-color="#f1e6d9"/></linearGradient>
+  </defs>
+  <rect x="3" y="3" width="42" height="42" rx="10" fill="url(#bgt79)"/>
+  <rect x="3" y="3" width="42" height="17" rx="10" fill="url(#sht79)"/>
+  <rect x="3.25" y="3.25" width="41.5" height="41.5" rx="9.75" fill="none" stroke="#3b2f27" stroke-opacity="0.1" stroke-width="0.5"/>
+  <defs><clipPath id="rvp"><rect x="4" y="4" width="40" height="40"/></clipPath></defs>
+  <g clip-path="url(#rvp)"><g transform="translate(-2.000 -2.600) scale(0.81250)"><rect width="32" height="32" x="16" y="16" fill="#9a4b1a" rx="2.667" style="paint-order:normal"/><circle cx="-42" cy="32" r="3" fill="#e26b24" style="paint-order:normal" transform="rotate(-90)"/><path fill="#fff6e8" d="M35 42a3 3 0 0 0-.407-1.5H32a1.5 1.5 0 0 0-1.5 1.5 1.5 1.5 0 0 0 1.5 1.5h2.596A3 3 0 0 0 35 42" opacity=".25" style="paint-order:normal"/><circle cx="-42" cy="22.407" r="3" fill="#e26b24" style="paint-order:normal" transform="rotate(-90)"/><path fill="#fff6e8" d="M22.407 39a3 3 0 0 0-1.5.407V42a1.5 1.5 0 0 0 1.5 1.5 1.5 1.5 0 0 0 1.5-1.5v-2.596a3 3 0 0 0-1.5-.404" opacity=".25" style="paint-order:normal"/><circle cx="-42" cy="41" r="3" fill="#e26b24" style="paint-order:normal" transform="rotate(-90)"/><path fill="#fff6e8" d="M41 45a3 3 0 0 0 1.5-.407V42a1.5 1.5 0 0 0-1.5-1.5 1.5 1.5 0 0 0-1.5 1.5v2.596A3 3 0 0 0 41 45" opacity=".25" style="paint-order:normal"/><rect width="26" height="18" x="19" y="19" fill="#743c18" ry="1" style="paint-order:normal"/><path fill="#ff974b" d="M21 20h5v16h-5zm8 10h6v6h-6z" style="paint-order:normal"/><path fill="#e46d26" d="M38 26h5v10h-5z" style="paint-order:normal"/></g></g>
+</svg>
