@@ -39,6 +39,9 @@
 , python3
 , papirus-icon-theme
 , adwaita-icon-theme
+, glib
+, dconf
+, gsettings-desktop-schemas
 , importedApps ? true
 }:
 
@@ -101,6 +104,18 @@ stdenvNoCC.mkDerivation {
     exec ${runtimeShell} ${./tools/regen-icons.sh}
     EOF
     chmod +x "$out/bin/roudix-icons-regen"
+
+    # Run by the Noctalia template (nix/noctalia.nix): Roudix repainted with the live palette.
+    cat > "$out/bin/roudix-icons-noctalia" <<EOF
+    #!${runtimeShell}
+    data=\''${XDG_DATA_HOME:-\$HOME/.local/share}
+    export XDG_DATA_DIRS="\''${XDG_DATA_DIRS:-}:/run/current-system/sw/share:/etc/profiles/per-user/\$(id -un)/share:\$HOME/.nix-profile/share:/var/lib/flatpak/exports/share:\$data/flatpak/exports/share:${vendorDirs}"
+    export GEN=${generator}/bin/roudix-icons-auto THEMES=$out/share/icons
+    export GSETTINGS_SCHEMA_DIR=${gsettings-desktop-schemas}/share/gsettings-schemas/${gsettings-desktop-schemas.name}/glib-2.0/schemas
+    export GIO_EXTRA_MODULES=${dconf.lib}/lib/gio/modules GSETTINGS=${glib.bin}/bin/gsettings
+    exec ${python3}/bin/python3 ${./tools/noctalia_sync.py}
+    EOF
+    chmod +x "$out/bin/roudix-icons-noctalia"
 
     runHook postInstall
   '';

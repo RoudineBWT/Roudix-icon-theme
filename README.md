@@ -46,6 +46,22 @@ available that way unless you build the generator in `dux/` and run `tools/regen
 `nix build .#roudix-icon-theme-no-imports` leaves out the app icons converted from Tela / Papirus; those apps are then
 drawn by the generator. The theme still contains GPL-3.0 files (Papirus interface icons).
 
+## Follow Noctalia (`Roudix-Noctalia`)
+
+`Roudix-Noctalia` is the Roudix theme repainted with your current Noctalia (v5) palette, dark or light, and repainted
+again when you change wallpaper or colour scheme. Error, warning and success colours and coloured folders are kept.
+
+```nix
+# Home Manager
+imports = [ inputs.roudix-icon-theme.homeManagerModules.noctalia ];
+programs.roudix-icons.noctalia.enable = true;
+```
+
+Then select `Roudix-Noctalia` once (`nwg-look`, or `roudix.iconTheme = "Roudix-Noctalia";`). If it is the active theme,
+it is switched away and back after each repaint so GTK apps reload it. Qt apps need a restart.
+
+The files are written to `~/.local/share/icons` by `roudix-icons-noctalia` (about 80 MB). It can be run by hand.
+
 ## How the static icons are made
 
 1. **Brand logos** (simple-icons), recentred and recoloured with the orange gradient.

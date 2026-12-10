@@ -18,6 +18,8 @@
         default = roudix-icon-theme;
       });
 
+      homeManagerModules.noctalia = import ./nix/noctalia.nix self;
+
       overlays.default = final: _prev: {
         roudix-icon-theme = final.callPackage ./default.nix { };
         roudix-icon-theme-no-imports = final.callPackage ./default.nix { importedApps = false; };
