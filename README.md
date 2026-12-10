@@ -47,6 +47,14 @@ volume, luminosité... venaient du thème parent en crème/bleu. Pour régénér
 
     python3 tools/add_papirus_symbolic.py <dépôt papirus-icon-theme>
 
+## Icônes d'interface Lucide (remplacement progressif de Papirus)
+Les ~350 noms les plus visibles (navigation, édition, fichiers, média, volume, réseau, Wi-Fi, batterie, Bluetooth,
+notifications, session, météo) sont redessinés avec **Lucide** (ISC), en orange Roudix. Le reste garde Papirus.
+La table `nom freedesktop -> icône Lucide` est dans le script ; pour en ajouter, compléter `TABLE` puis lancer,
+**après tous les autres scripts** (relancer `add_papirus_*` remet les versions Papirus) :
+
+    python3 tools/add_lucide_ui.py <lucide-static/package>
+
 ## Gestionnaire de fichiers
 `system-file-manager`, `org.kde.dolphin`, `file-manager` (et leurs alias : Nautilus, Thunar, PCManFM-Qt...) utilisent le
 **dossier home Roudix** (`places/user-home`, orange) posé dans la tuile Roudix, comme les autres icônes d'apps.
@@ -106,6 +114,7 @@ Puis les retouches par-dessus (à relancer après chaque régénération) :
     python3 tools/extras_complete.py <Tela-icon-theme> <Papirus>/64x64/apps       # tous les noms Tela/Papirus restants
     python3 tools/extras_missing.py <lucide-static/package> <simple-icons/package> <Papirus>/Papirus-Dark   # dossiers, types de fichiers, périphériques encore absents
     python3 tools/add_cosmic.py <dépôt papirus-icon-theme>                        # noms COSMIC (symboliques, emblèmes, alias)
+    python3 tools/add_lucide_ui.py <lucide-static/package>                        # interface Lucide, toujours en dernier
 
 ## Licences
 **Attention : une partie du thème est en GPL-3.0** (icônes converties depuis Tela/Papirus). Détails et option « sans GPL » dans `LICENSES.md`.

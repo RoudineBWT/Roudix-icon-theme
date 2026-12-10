@@ -1,6 +1,6 @@
-<svg width="22" height="22" version="1.1" xmlns="http://www.w3.org/2000/svg">
- <defs>
-  <style id="roudix-color-scheme" type="text/css">.ColorScheme-Text { color:#E0661A; } .ColorScheme-Highlight { color:#E0661A; } .ColorScheme-NeutralText { color:#ff9800; } .ColorScheme-PositiveText { color:#4caf50; } .ColorScheme-NegativeText { color:#f44336; }</style>
- </defs>
- <path class="ColorScheme-Text" d="M 11,4 C 10.45,4 10,4.45 10,5 10,5.03 9.999766,5.069609 10.0098,5.099609 9.513,5.199409 9.050675,5.3850402 8.619175,5.6191402 L 16,13 V 12 10 C 16,7.57 14.280034,5.5596094 11.990234,5.0996094 12.000234,5.0696094 12,5.03 12,5 12,4.45 11.55,4 11,4 Z M 5.5,4.5 4,6 6.3066406,8.3066406 C 6.1126225,8.8349112 6,9.401894 6,10 v 4.5 l -2,2 V 17 h 2 9 L 16.5,18.5 18,17 Z M 9.269531,18 c 0.36,0.62 1.020469,1 1.730469,1 0.71,0 1.370469,-0.38 1.730469,-1 z" style="fill:currentColor;opacity:.35"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0661A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10.268 21a2 2 0 0 0 3.464 0" />
+  <path d="M17 17H4a1 1 0 0 1-.74-1.673C4.59 13.956 6 12.499 6 8a6 6 0 0 1 .258-1.742" />
+  <path d="m2 2 20 20" />
+  <path d="M8.668 3.01A6 6 0 0 1 18 8c0 2.687.77 4.653 1.707 6.05" />
 </svg>
