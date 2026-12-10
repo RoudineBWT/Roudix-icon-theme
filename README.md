@@ -18,6 +18,13 @@ carré arrondi 48×48 (`rx=10`), dégradé chaud, reflet en haut, liseré fin, g
    Chaque app garde sa forme reconnaissable, en palette Roudix, et tout reste vectoriel.
 4. Les ~90 noms sans icône source exploitable (noms génériques FreeDesktop) ont un glyphe Lucide dans la tuile.
 
+### Fonds retirés sur les icônes converties
+`tools/unplate_imported.py` enlève le disque ou carré de fond hérité de Tela / Papirus (« icône dans l'icône »), agrandit
+le glyphe et l'éclaircit. Les cas ambigus ne sont pas touchés ; pour exclure une app, l'ajouter à `SKIP`.
+À relancer après `build_roudix.py` (dépendances : lxml, cairosvg, pillow) :
+
+    python3 tools/unplate_imported.py
+
 ## Contenu
 | Dossier | Contenu |
 |---|---|
