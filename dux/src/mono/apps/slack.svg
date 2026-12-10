@@ -1,0 +1,11 @@
+<!-- Slack: original one-color glyph for Dux Icons (MIT). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="#000">
+  <rect x="10" y="23" width="21" height="8" rx="4"/>
+  <rect x="23" y="10" width="8" height="10" rx="4"/>
+  <rect x="33" y="10" width="8" height="21" rx="4"/>
+  <rect x="44" y="23" width="10" height="8" rx="4"/>
+  <rect x="33" y="33" width="21" height="8" rx="4"/>
+  <rect x="33" y="44" width="8" height="10" rx="4"/>
+  <rect x="23" y="33" width="8" height="21" rx="4"/>
+  <rect x="10" y="33" width="10" height="8" rx="4"/>
+</svg>

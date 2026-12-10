@@ -1,0 +1,6 @@
+<!-- Alacritty: original terminal glyph for Dux Icons (MIT). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="#000">
+  <path fill-rule="evenodd" d="M11 7h42v50H11V7Zm6 6v38h30V13H17Z"/>
+  <path d="M17 13h30v4H17z"/>
+  <path fill-rule="evenodd" d="m32 22 11 25h-6l-5-11-5 11h-6l11-25Zm0 10 2 5h-4l2-5Z"/>
+</svg>

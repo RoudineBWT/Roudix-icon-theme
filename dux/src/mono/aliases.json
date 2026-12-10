@@ -1,0 +1,7 @@
+{
+  "apps": {
+    "Alacritty": ["alacritty", "org.alacritty.Alacritty"],
+    "com.mitchellh.ghostty": ["ghostty"],
+    "slack": ["com.slack.Slack"]
+  }
+}

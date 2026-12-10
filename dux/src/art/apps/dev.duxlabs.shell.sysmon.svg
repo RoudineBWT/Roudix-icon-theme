@@ -1,0 +1,22 @@
+<!-- monitor_heart glyph from Material Symbols Rounded, Apache License 2.0, https://github.com/google/material-design-icons -->
+<!-- Dux System Monitor: lavender body with a 3px mid-tone rim just inside the outline. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5F0FF"/>
+      <stop offset="1" stop-color="#D0BCFF"/>
+    </linearGradient>
+    <rect id="frame" x="80" y="-800" width="800" height="640" rx="80"/>
+    <!-- A mask, not a clip-path: QtSvg ignores clip-path. It keeps the inner half of the rim stroke. -->
+    <mask id="inside" maskUnits="userSpaceOnUse" x="0" y="-960" width="960" height="960">
+      <use href="#frame" fill="#fff"/>
+    </mask>
+  </defs>
+  <g transform="translate(-5.333 69.333) scale(0.077778)">
+    <g mask="url(#inside)">
+      <use href="#frame" fill="url(#body)"/>
+      <path d="M400-280q11 0 21-5.5t15-16.5l124-248 44 88q5 11 15 16.5t21 5.5h240v-80H665l-69-138q-5-11-15-15.5t-21-4.5q-11 0-21 4.5T524-658L400-410l-44-88q-5-11-15-16.5t-21-5.5H80v80h215l69 138q5 11 15 16.5t21 5.5Z" fill="#9F7AEA"/>
+      <use href="#frame" fill="none" stroke="#9F7AEA" stroke-width="77.2"/>
+    </g>
+  </g>
+</svg>

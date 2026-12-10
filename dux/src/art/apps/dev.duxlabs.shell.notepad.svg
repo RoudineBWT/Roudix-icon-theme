@@ -1,0 +1,23 @@
+<!-- page glyph from Material Symbols Rounded, Apache License 2.0, https://github.com/google/material-design-icons -->
+<!-- Dux Notepad: lavender body with a 3px mid-tone rim just inside the outline. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5F0FF"/>
+      <stop offset="1" stop-color="#D0BCFF"/>
+    </linearGradient>
+    <path id="page" d="M240-80q-33 0-56.5-23.5T160-160v-640q0-33 23.5-56.5T240-880h287q16 0 30.5 6t25.5 17l194 194q11 11 17 25.5t6 30.5v447q0 33-23.5 56.5T720-80H240Z"/>
+    <!-- A mask, not a clip-path: QtSvg ignores clip-path. It keeps the inner half of the rim stroke. -->
+    <mask id="inside" maskUnits="userSpaceOnUse" x="0" y="-960" width="960" height="960">
+      <use href="#page" fill="#fff"/>
+    </mask>
+  </defs>
+  <g transform="translate(-5.333 69.333) scale(0.077778)">
+    <g mask="url(#inside)">
+      <use href="#page" fill="url(#body)"/>
+      <path d="M530-880H800V-610H570Q530-610 530-650Z" fill="#9F7AEA"/>
+      <use href="#page" fill="none" stroke="#9F7AEA" stroke-width="77.2" stroke-linejoin="round"/>
+    </g>
+    <path d="M360-240h240q17 0 28.5-11.5T640-280q0-17-11.5-28.5T600-320H360q-17 0-28.5 11.5T320-280q0 17 11.5 28.5T360-240Zm0-160h240q17 0 28.5-11.5T640-440q0-17-11.5-28.5T600-480H360q-17 0-28.5 11.5T320-440q0 17 11.5 28.5T360-400Z" fill="#9F7AEA"/>
+  </g>
+</svg>

@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" version="1.1">
- <defs>
-  <style id="roudix-color-scheme" type="text/css">
-   .ColorScheme-Text { color:#FF8C42; } .ColorScheme-Highlight { color:#FF8C42; } .ColorScheme-NeutralText { color:#ff9800; } .ColorScheme-PositiveText { color:#4caf50; } .ColorScheme-NegativeText { color:#f44336; }
-  </style>
- </defs>
- <g transform="translate(-544,402.01)">
-  <path style="fill:currentColor" class="ColorScheme-NeutralText warning" d="m 4,3 0,8.604 c -2e-4,4.947 7,7.396 7,7.396 0,0 7,-2.449 7,-7.396 L 18,3 4,3 Z m 2,2 5,0 0,5 5,0 0,2.199 C 16,15.812 11,17 11,17 l 0,-7 -5,0 0,-5 z" transform="translate(545,-401.01)"/>
- </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><defs/><path fill="#FF8C42" d="M21,13 Q21,19.99 12.669,22.894 Q11.994,23.123 11.334,22.882 Q3,20 3,13 L3,6 Q3,4 5,4 Q7.751,4 10.582,1.527 Q12,0.315 13.41,1.52 Q16.247,4 19,4 Q21,4 21,6 Z M19,13 L19,6 Q15.496,6 12.11,3.04 Q12,2.946 11.898,3.033 Q8.502,6 5,6 L5,13 Q5,18.579 11.996,20.995 Q12.008,20.999 12.019,21.003 Q19,18.566 19,13 Z"/><path fill="#FF8C42" d="M13,8 L13,12 Q13,12.414 12.707,12.707 Q12.414,13 12,13 Q11.586,13 11.293,12.707 Q11,12.414 11,12 L11,8 Q11,7.586 11.293,7.293 Q11.586,7 12,7 Q12.414,7 12.707,7.293 Q13,7.586 13,8 Z"/><path fill="#FF8C42" d="M12,15 L12.01,15 Q12.424,15 12.717,15.293 Q13.01,15.586 13.01,16 Q13.01,16.414 12.717,16.707 Q12.424,17 12.01,17 L12,17 Q11.586,17 11.293,16.707 Q11,16.414 11,16 Q11,15.586 11.293,15.293 Q11.586,15 12,15 Z"/></svg>

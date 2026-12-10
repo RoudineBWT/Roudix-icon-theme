@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" version="1.1">
- <defs>
-  <style id="roudix-color-scheme" type="text/css">
-   .ColorScheme-Text { color:#FF8C42; } .ColorScheme-Highlight { color:#FF8C42; } .ColorScheme-NeutralText { color:#ff9800; } .ColorScheme-PositiveText { color:#4caf50; } .ColorScheme-NegativeText { color:#f44336; }
-  </style>
- </defs>
- <path style="fill:currentColor" class="ColorScheme-Text" d="m 12,5 a 2,2 0 0 0 -2,2 2,2 0 0 0 2,2 2,2 0 0 0 2,-2 2,2 0 0 0 -2,-2 z m 0,5 a 2,2 0 0 0 -2,2 2,2 0 0 0 2,2 2,2 0 0 0 2,-2 2,2 0 0 0 -2,-2 z m 0,5 a 2,2 0 0 0 -2,2 2,2 0 0 0 2,2 2,2 0 0 0 2,-2 2,2 0 0 0 -2,-2 z"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><defs/><path fill="#FF8C42" d="M14,12 Q14,14 12,14 Q10,14 10,12 Q10,10 12,10 Q14,10 14,12 Z"/><path fill="#FF8C42" d="M14,5 Q14,7 12,7 Q10,7 10,5 Q10,3 12,3 Q14,3 14,5 Z"/><path fill="#FF8C42" d="M14,19 Q14,21 12,21 Q10,21 10,19 Q10,17 12,17 Q14,17 14,19 Z"/></svg>

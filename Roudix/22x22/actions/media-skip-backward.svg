@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22">
- <defs>
-  <style id="roudix-color-scheme" type="text/css">
-   .ColorScheme-Text { color:#FF8C42; } .ColorScheme-Highlight { color:#FF8C42; } .ColorScheme-NeutralText { color:#ff9800; } .ColorScheme-PositiveText { color:#4caf50; } .ColorScheme-NegativeText { color:#f44336; }
-  </style>
- </defs>
- <path style="fill:currentColor" class="ColorScheme-Text" d="M 0 4 L 0 12 L 2 12 L 2 8 L 2 4 L 0 4 z M 2 8 L 9 12 L 9 8 L 9 4 L 2 8 z M 9 8 L 16 12 L 16 4 L 9 8 z" transform="translate(3 3)"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"><defs/><path fill="#FF8C42" d="M17.456,3.428 Q18.956,2.528 20.478,3.389 Q22,4.251 22,6 L22,18 Q22,19.749 20.478,20.611 Q18.956,21.472 17.457,20.572 L7.46,14.575 Q6.001,13.703 6,12.003 Q5.998,10.302 7.457,9.427 Z M18.485,5.142 L8.485,11.143 Q7.999,11.434 8,12.001 Q8,12.568 8.488,12.859 L18.486,18.858 Q18.985,19.157 19.493,18.87 Q20,18.583 20,18 L20,6 Q20,5.417 19.493,5.13 Q18.985,4.843 18.485,5.142 Z"/><path fill="#FF8C42" d="M2,20 L2,4 Q2,3.586 2.293,3.293 Q2.586,3 3,3 Q3.414,3 3.707,3.293 Q4,3.586 4,4 L4,20 Q4,20.414 3.707,20.707 Q3.414,21 3,21 Q2.586,21 2.293,20.707 Q2,20.414 2,20 Z"/></svg>
