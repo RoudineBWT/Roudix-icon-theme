@@ -79,8 +79,29 @@ Ce qui a été ajouté par `tools/add_cosmic.py <dépôt papirus-icon-theme>` (�
   `roudix-cosmic-settings-*` ou, à défaut, vers les tuiles Roudix équivalentes ; `devices/payment-card` (nouvelle tuile) et
   `audio-subwoofer*` (alias de `audio-speakers`).
 
-## Ce qui n'est pas dessiné
-Les symboliques hors Papirus (ex. noms propres à Adwaita/Breeze absents de Papirus) viennent du thème parent.
+## Ce qui n'est pas dessiné : le repli Roudix-Auto (Dux)
+Le thème n'hérite plus de Papirus : `Inherits=Roudix-Auto,Adwaita,breeze,hicolor`. Les apps que le jeu statique ne connaît pas
+(Zed, Stremio, Helium, Heroic…) sont **encadrées à la connexion** par `roudix-icons-regen`, qui lance le générateur
+[Dux Icons](https://github.com/duxlabs-dev/dux-icons) (fork MIT dans `dux/`, voir `dux/NOTICE`) avec le style des tuiles Roudix
+(carré arrondi, tuile `#2a211b` / `#f6ede3`, glyphe orange, `palettes/auto-*.json`) dans `~/.local/share/icons/Roudix-Auto`
+(`Roudix-Light-Auto`). Le jeu statique passe toujours en premier ; Dux ne comble que les trous, avec l'icône réellement installée.
+Papirus / Adwaita ne servent qu'à la génération, comme source de glyphes d'apps. Les glyphes gris des symboliques GNOME/Papirus
+(`#444444`, `#241f31`…) sont repeints en orange pour rester lisibles sur la tuile.
+
+La commande se lance aussi à la main : `roudix-icons-regen` (idempotente).
+
+### Variante sans icônes converties (`roudix-icon-theme-no-imports`)
+`nix build .#roudix-icon-theme-no-imports` retire les ~700 icônes d'apps converties de Tela/Papirus (GPL-3.0, `tools/strip_imported_apps.py`) :
+ces apps sont alors dessinées par Dux d'après leur vraie icône. Rendu plus uniforme (un glyphe orange) et moins illustré que Tela converti,
+voir `previews/preview-imported-vs-auto.png` (haut : Tela converti, bas : Dux). **Le thème reste en partie GPL-3.0** : les icônes d'interface
+Papirus (actions / panel / status) et `add_papirus_gaps.py` en restent.
+
+### Manques Papirus comblés
+* **Dossiers de couleur** (`folder-<couleur>[-<type>]`, `user-<couleur>-home|home-open|desktop`, les 25 couleurs de papirus-folders) :
+  dérivés des dossiers Roudix par décalage de teinte, même silhouette et même dégradé (`tools/add_folder_colors.py`, MIT).
+* **Animations réseau** (`nm-stage*`), **émotes**, **emblèmes de synchro** (Nextcloud…), **haut-parleurs de test**, actions `financial-*`,
+  symboliques Evince : copiés de Papirus et recolorés (`tools/add_papirus_gaps.py`, GPL-3.0).
+* Non repris : applets Plasma, panneaux Deepin, logos d'autres distributions, `com.github.torikulhabib.mindi.*`, iPod.
 
 ## Utilisation dans Roudix
 Le thème est un paquet Nix (`default.nix`, `nix build .#roudix-icon-theme`) branché sur l'option existante :
@@ -89,11 +110,12 @@ Le thème est un paquet Nix (`default.nix`, `nix build .#roudix-icon-theme`) bra
     roudix.iconTheme = "roudix-light";  # tuiles crème
 
 (aussi dans `roudix-switcher`, page « Icon Theme »). Le défaut reste `"papirus"` ; Papirus-Roudix et Tela-Roudix
-sont inchangés. Le thème hérite de Papirus-Dark (Papirus-Light pour la variante claire) pour les icônes
-symboliques et tout ce qu'il ne dessine pas, donc Papirus est installé avec lui.
+sont inchangés. Le thème n'hérite plus de Papirus : **Papirus n'a plus besoin d'être installé avec lui**. Il faut en revanche lancer
+`roudix-icons-regen` à la connexion (service home-manager `systemd.user.services.roudix-icons-regen`, `ExecStart = "${roudix-icon-theme}/bin/roudix-icons-regen"`)
+pour que les apps hors jeu statique reçoivent leur tuile.
 
 Hors Roudix : copier `Roudix` (et/ou `Roudix-Light`) dans `~/.local/share/icons/` ; `index.theme` y hérite
-d'Adwaita/Breeze (la version Nix remplace ce `Inherits` par Papirus).
+d'Adwaita/Breeze (la version Nix le remplace par `Roudix-Auto`, généré par `roudix-icons-regen`).
 
 ## Compatibilité Qt / KDE (important)
 Qt (QtSvg = SVG Tiny 1.2, donc Plasma, Dolphin, Kickoff, le panneau…) **ignore les `<svg>` imbriqués**.
@@ -120,8 +142,8 @@ Puis les retouches par-dessus (à relancer après chaque régénération) :
 **Attention : une partie du thème est en GPL-3.0** (icônes converties depuis Tela/Papirus). Détails et option « sans GPL » dans `LICENSES.md`.
 
 ## Ne rien laisser tomber sur Papirus
-Roudix hérite de Papirus-Dark / Papirus-Light pour ce qu'il ne dessine pas : une icône absente s'affiche donc aux
-couleurs de Papirus (bleu, ou ce que `papirus-folders` y a mis). `tools/extras_missing.py` couvre tous les **lieux**
+(Historique : avant le repli Roudix-Auto, Roudix héritait de Papirus-Dark / Papirus-Light ; une icône absente s'affichait donc aux
+couleurs de Papirus.) `tools/extras_missing.py` couvre tous les **lieux**
 (les 42 dossiers `folder-projects`, `folder-code`, `folder-github`, `folder-steam`, les variantes « ouvert »…), **périphériques**
 et **types de fichiers** de Papirus-Dark que les autres scripts n'avaient pas : dossiers et tuiles aux glyphes Lucide ou aux logos
 simple-icons, types de fichiers en alias vers une page Roudix (images, vidéos, archives, code…) ou en page à glyphe (ROM de jeux,
@@ -130,4 +152,4 @@ machines virtuelles, CAO, bases de données…).
     python3 tools/extras_missing.py --check <lucide-static/package> <simple-icons/package> <Papirus>/Papirus-Dark
 
 liste ce qui manque encore (résultat actuel : **0** lieu, périphérique ou type de fichier ; les apps étaient déjà toutes couvertes).
-Les dossiers `folder-<couleur>-*` de `papirus-folders` ne sont pas repris : personne ne les demande tels quels.
+Les dossiers `folder-<couleur>-*` de `papirus-folders` sont maintenant générés (voir « Manques Papirus comblés »).

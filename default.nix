@@ -14,23 +14,74 @@
 #
 # UI icons (go-previous, edit-find, audio-volume-*, tray/panel...) are Papirus-Dark /
 # Papirus-Light's 16/22/24 px monochrome actions/panel/status sets, embedded as-is
-# (tools/add_papirus_ui.py) so they no longer depend on the parent theme. Whatever the
-# theme still doesn't draw falls back to
-# Papirus-Dark (Papirus-Light for the light variant), then Adwaita / Breeze /
-# hicolor, so Papirus has to be installed next to it — icon-theme.nix and
-# modules/home/theming/gtk-theme.nix do that.
+# (tools/add_papirus_ui.py). The theme no longer falls back to Papirus: what it
+# did not draw is now in the theme or generated.
+#   * folder colours (folder-<colour>[-<type>], user-<colour>-*): derived from the
+#     Roudix folders (tools/add_folder_colors.py);
+#   * animations, emotes, sync emblems, speaker devices...: copied from Papirus and
+#     recoloured (tools/add_papirus_gaps.py);
+#   * every other installed app (Zed, Stremio, Helium...): framed at login by
+#     `roudix-icons-regen`, which runs the Dux Icons generator (fork in ./dux) in the
+#     Roudix tile style into ~/.local/share/icons/Roudix-Auto (Roudix-Light-Auto),
+#     the first thing Roudix inherits from. Papirus / Adwaita are only read by
+#     the generator as a source of app glyphs.
+#
+# `importedApps = false` drops the ~700 app icons converted from Tela / Papirus
+# (GPL-3.0, see LICENSES.md): those apps are then drawn by the generator too.
 #
 #   nix build .#roudix-icon-theme   # -> result/share/icons/{Roudix,Roudix-Light}
 #
 # Regenerate the SVGs (needs Tela, Papirus, simple-icons and lucide-static
 # checked out): see tools/build_roudix.py and README.md.
-{ lib, stdenvNoCC }:
+{ lib
+, stdenvNoCC
+, buildGoModule
+, runtimeShell
+, python3
+, papirus-icon-theme
+, adwaita-icon-theme
+, importedApps ? true
+}:
 
+let
+  # Dux Icons (MIT), used as an on-login generator of the Roudix-Auto themes.
+  generator = buildGoModule {
+    pname = "roudix-icons-auto";
+    version = "2.0";
+    src = ./dux;
+    vendorHash = null;           # the Go module has no dependencies
+    subPackages = [ "cmd/dux-icons" ];
+    doCheck = false;
+    postInstall = "mv $out/bin/dux-icons $out/bin/roudix-icons-auto";
+    meta.license = lib.licenses.mit;
+  };
+
+  vendorDirs = lib.makeSearchPath "share" [ papirus-icon-theme adwaita-icon-theme ];
+
+  variants = [
+    { name = "Roudix-Auto";       palette = ./palettes/auto-dark.json;  glyph = "#FF8C42"; }
+    { name = "Roudix-Light-Auto"; palette = ./palettes/auto-light.json; glyph = "#E0661A"; }
+  ];
+
+  # Same tile as the static theme (dark #2a211b / cream #f6ede3, orange glyph,
+  # rounded square). Glyphs drawn from GNOME / Papirus symbolic icons keep a
+  # neutral grey, so they are repainted with the glyph colour.
+  gen = dir: v: ''
+    ${generator}/bin/roudix-icons-auto --out "${dir}/${v.name}" --name "${v.name}" \
+      --palette ${v.palette} --shape rounded --gradient --highlight \
+      --app-style themed --no-folder-colors || exit 1
+    sed -i 's/^Inherits=.*/Inherits=Adwaita,breeze,hicolor/' "${dir}/${v.name}/index.theme"
+    find "${dir}/${v.name}/scalable/apps" -maxdepth 1 -type f -name '*.svg' ! -name 'dev.duxlabs*' \
+      -exec sed -i -E 's/#(444444|444|241f31|2e3436|bebebe)\b/${v.glyph}/Ig' {} +
+  '';
+in
 stdenvNoCC.mkDerivation {
   pname = "roudix-icon-theme";
-  version = "1.8";
+  version = "2.0";
 
   src = ./.;
+
+  nativeBuildInputs = lib.optional (!importedApps) python3;
 
   dontConfigure = true;
   dontBuild = true;
@@ -38,15 +89,31 @@ stdenvNoCC.mkDerivation {
   installPhase = ''
     runHook preInstall
 
-    mkdir -p "$out/share/icons"
+    mkdir -p "$out/share/icons" "$out/bin"
     # -a keeps the alias symlinks (relative, inside the same folder).
     cp -a Roudix Roudix-Light "$out/share/icons/"
     chmod -R u+w "$out/share/icons"
-
-    sed -i 's/^Inherits=.*/Inherits=Papirus-Dark,Adwaita,breeze,hicolor/' \
+    ${lib.optionalString (!importedApps) ''
+      python3 tools/strip_imported_apps.py mapping.json "$out/share/icons"
+    ''}
+    # Roudix first, then the generated tiles for apps it does not know.
+    sed -i 's/^Inherits=.*/Inherits=Roudix-Auto,Adwaita,breeze,hicolor/' \
       "$out/share/icons/Roudix/index.theme"
-    sed -i 's/^Inherits=.*/Inherits=Papirus-Light,Adwaita,breeze,hicolor/' \
+    sed -i 's/^Inherits=.*/Inherits=Roudix-Light-Auto,Adwaita,breeze,hicolor/' \
       "$out/share/icons/Roudix-Light/index.theme"
+
+    # Run at login (home-manager service) or by hand.
+    cat > "$out/bin/roudix-icons-regen" <<'EOF'
+    #!${runtimeShell}
+    # Frames the apps installed right now, in the Roudix tile style:
+    # ~/.local/share/icons/Roudix-Auto and Roudix-Light-Auto. Safe to re-run.
+    data=$XDG_DATA_HOME
+    [ -n "$data" ] || data=$HOME/.local/share
+    # a systemd user service does not always carry the NixOS profile dirs
+    export XDG_DATA_DIRS="$XDG_DATA_DIRS:/run/current-system/sw/share:/etc/profiles/per-user/$(id -un)/share:$HOME/.nix-profile/share:/var/lib/flatpak/exports/share:$data/flatpak/exports/share:${vendorDirs}"
+    ${lib.concatMapStrings (gen "$data/icons") variants}
+    EOF
+    chmod +x "$out/bin/roudix-icons-regen"
 
     runHook postInstall
   '';
@@ -57,8 +124,10 @@ stdenvNoCC.mkDerivation {
   };
 
   meta = {
-    description = "Native Roudix icon theme (dark and light tiles, orange glyphs)";
-    license = with lib.licenses; [ mit gpl3Only cc0 isc ];
+    description = "Native Roudix icon theme (dark and light tiles, orange glyphs), with Dux Icons as fallback for unknown apps";
+    # gpl3Only stays even without imported apps: the Papirus UI / gap icons are GPL-3.0 too.
+    license = with lib.licenses; [ mit gpl3Only cc0 isc asl20 ];  # asl20: Material marks in ./dux, see dux/NOTICE
     platforms = lib.platforms.all;
+    mainProgram = "roudix-icons-regen";
   };
 }

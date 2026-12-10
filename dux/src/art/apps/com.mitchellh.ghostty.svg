@@ -1,0 +1,17 @@
+<!-- Ghostty: original vector artwork for Dux Icons (MIT). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="body" gradientUnits="userSpaceOnUse" x1="32" y1="5" x2="32" y2="59">
+      <stop offset="0" stop-color="#8299f6"/>
+      <stop offset="1" stop-color="#4562d5"/>
+    </linearGradient>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="32" y1="14" x2="32" y2="51">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e8ebf7"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 55V29C10 15.6 19.5 6 32 6s22 9.6 22 23v26c-4 3-7-2-11-2s-5 5-11 5-6-5-11-5-6 5-11 2Z" fill="url(#body)" stroke="#9db0ff" stroke-opacity=".58" stroke-width="1.4"/>
+  <path d="M15 48V29c0-8.8 7-15 17-15s17 6.2 17 15v19c-3.5 3-6-1-9.5-1s-3.5 4-7.5 4-3.5-4-7.5-4-6 4-9.5 1Z" fill="url(#face)"/>
+  <path d="m22 26 7 6-7 6m13 0h9" fill="none" stroke="#586071" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15 25c1-8 7-13 17-13" fill="none" stroke="#fff" stroke-opacity=".24" stroke-width="2" stroke-linecap="round"/>
+</svg>

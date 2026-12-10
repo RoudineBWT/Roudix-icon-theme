@@ -12,11 +12,15 @@
     {
       packages = forAllSystems (pkgs: rec {
         roudix-icon-theme = pkgs.callPackage ./default.nix { };
+        # Same themes without the ~700 app icons converted from Tela / Papirus
+        # (GPL-3.0): those apps are drawn at login by roudix-icons-regen (Dux).
+        roudix-icon-theme-no-imports = pkgs.callPackage ./default.nix { importedApps = false; };
         default = roudix-icon-theme;
       });
 
       overlays.default = final: _prev: {
         roudix-icon-theme = final.callPackage ./default.nix { };
+        roudix-icon-theme-no-imports = final.callPackage ./default.nix { importedApps = false; };
       };
     };
 }

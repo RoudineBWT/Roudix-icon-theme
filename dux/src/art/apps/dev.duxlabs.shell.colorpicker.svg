@@ -1,0 +1,19 @@
+<!-- palette glyph from Material Symbols Rounded, Apache License 2.0, https://github.com/google/material-design-icons -->
+<!-- Dux Color Picker: lavender body with a 3px mid-tone rim just inside the outline. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5F0FF"/>
+      <stop offset="1" stop-color="#D0BCFF"/>
+    </linearGradient>
+    <path id="palette" d="M480-80q-82 0-155-31.5t-127.5-86Q143-252 111.5-325T80-480q0-83 32.5-156t88-127Q256-817 330-848.5T488-880q80 0 151 27.5t124.5 76q53.5 48.5 85 115T880-518q0 115-70 176.5T640-280h-74q-9 0-12.5 5t-3.5 11q0 12 15 34.5t15 51.5q0 50-27.5 74T480-80Z"/>
+    <!-- A mask, not a clip-path: QtSvg ignores clip-path. It keeps the inner half of the rim stroke. -->
+    <mask id="inside" maskUnits="userSpaceOnUse" x="0" y="-960" width="960" height="960">
+      <use href="#palette" fill="#fff"/>
+    </mask>
+  </defs>
+  <g transform="translate(-5.333 69.333) scale(0.077778)">
+    <use href="#palette" fill="url(#body)" stroke="#9F7AEA" stroke-width="77.2" stroke-linejoin="round" mask="url(#inside)"/>
+    <path d="M260-440q26 0 43-17t17-43q0-26-17-43t-43-17q-26 0-43 17t-17 43q0 26 17 43t43 17Zm120-160q26 0 43-17t17-43q0-26-17-43t-43-17q-26 0-43 17t-17 43q0 26 17 43t43 17Zm200 0q26 0 43-17t17-43q0-26-17-43t-43-17q-26 0-43 17t-17 43q0 26 17 43t43 17Zm120 160q26 0 43-17t17-43q0-26-17-43t-43-17q-26 0-43 17t-17 43q0 26 17 43t43 17Z" fill="#9F7AEA"/>
+  </g>
+</svg>

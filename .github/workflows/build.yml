@@ -7,6 +7,9 @@ on:
       - "Roudix/**"
       - "Roudix-Light/**"
       - "default.nix"
+      - "dux/**"
+      - "palettes/**"
+      - "tools/strip_imported_apps.py"
       - "flake.nix"
       - "flake.lock"
       - ".github/workflows/build.yml"
@@ -15,6 +18,9 @@ on:
       - "Roudix/**"
       - "Roudix-Light/**"
       - "default.nix"
+      - "dux/**"
+      - "palettes/**"
+      - "tools/strip_imported_apps.py"
       - "flake.nix"
       - "flake.lock"
   workflow_dispatch:
@@ -35,12 +41,22 @@ jobs:
           authToken: "${{ secrets.CACHIX_AUTH_TOKEN }}"
 
       - name: Build
-        run: nix build .#default --print-build-logs
+        run: nix build .#default .#roudix-icon-theme-no-imports --print-build-logs
 
       - name: Check the installed layout
         run: |
           test -f result/share/icons/Roudix/index.theme
           test -f result/share/icons/Roudix-Light/index.theme
-          grep -q '^Inherits=Papirus-Dark'  result/share/icons/Roudix/index.theme
-          grep -q '^Inherits=Papirus-Light' result/share/icons/Roudix-Light/index.theme
+          grep -q '^Inherits=Roudix-Auto,'       result/share/icons/Roudix/index.theme
+          grep -q '^Inherits=Roudix-Light-Auto,' result/share/icons/Roudix-Light/index.theme
+          ! grep -qi papirus result/share/icons/Roudix/index.theme
           test -e result/share/icons/Roudix/scalable/places/start-here.svg
+          test -e result/share/icons/Roudix/scalable/places/folder-blue-music.svg
+          test -x result/bin/roudix-icons-regen
+
+      - name: Check the no-imports variant
+        run: |
+          out=$(nix build .#roudix-icon-theme-no-imports --no-link --print-out-paths)
+          test -e "$out/share/icons/Roudix/scalable/places/start-here.svg"
+          test ! -e "$out/share/icons/Roudix/scalable/apps/roudix-0ad.svg"
+          test -z "$(find "$out/share/icons" -xtype l)"
