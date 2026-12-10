@@ -37,8 +37,8 @@ inputs.roudix-icon-theme = {
 
 Use `inputs.roudix-icon-theme.packages.${system}.roudix-icon-theme`, and run `roudix-icons-regen` at login
 (for instance a `systemd.user.services.roudix-icons-regen` with
-`ExecStart = "${roudix-icon-theme}/bin/roudix-icons-regen"`). Run it again by hand after installing new apps; it is
-safe to repeat. It writes to `~/.local/share/icons`.
+`ExecStart = "${roudix-icon-theme}/bin/roudix-icons-regen"`). It only does work when the theme or the installed apps
+changed (`--force` redraws anyway), so it can be triggered as often as you like. It writes to `~/.local/share/icons`.
 
 Without Nix: copy `Roudix` and/or `Roudix-Light` into `~/.local/share/icons/`. The generated variants are not
 available that way unless you build the generator in `dux/` and run `tools/regen-icons.sh` (see its header).

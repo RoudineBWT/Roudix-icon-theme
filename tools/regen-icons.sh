@@ -9,6 +9,8 @@
 #
 # Environment: GEN (generator), THEMES (static themes), PALETTES, COLOR_APPS (space separated),
 #              DATA (optional, default $XDG_DATA_HOME or ~/.local/share)
+#
+# Does nothing when neither the theme nor the installed apps changed; --force redraws anyway.
 set -eu
 DATA=${DATA:-${XDG_DATA_HOME:-$HOME/.local/share}}
 
@@ -40,6 +42,31 @@ keep_colour() { # <name> <palette> : apps listed in COLOR_APPS keep their origin
   rm -rf "$tmp"
 }
 
+fingerprint() { # theme version (store paths, options) + installed apps and the icon each one names
+  printf '%s\n' "$0" "$GEN" "$THEMES" "$PALETTES" "${COLOR_APPS:-}"
+  printf '%s\n' "$DATA:${XDG_DATA_DIRS:-}" | tr ':' '\n' | awk 'NF && !seen[$0]++' | while IFS= read -r dir; do
+    for f in "$dir"/applications/*.desktop "$dir"/applications/*/*.desktop; do
+      [ -f "$f" ] || continue
+      printf '%s %s\n' "${f##*/applications/}" "$(sed -n '/^Icon=/{p;q}' "$f")"
+    done
+  done | LC_ALL=C sort -u
+}
+
+stamp_file=$DATA/icons/.roudix-icons.stamp
+stamp=$(fingerprint | sha256sum | cut -d' ' -f1)
+if [ "${1:-}" != --force ] && [ "$(cat "$stamp_file" 2>/dev/null || true)" = "$stamp" ]; then
+  complete=1
+  for base in Roudix Roudix-Light; do
+    for kind in Auto Tinted Themed Color; do
+      [ -f "$DATA/icons/$base-$kind/index.theme" ] || complete=
+    done
+  done
+  if [ -n "$complete" ]; then
+    echo "roudix-icons-regen: nothing changed"
+    exit 0
+  fi
+fi
+
 for base in Roudix Roudix-Light; do
   case $base in
     Roudix) palette=auto-dark;  glyph='#FF8C42' ;;
@@ -68,3 +95,6 @@ for base in Roudix Roudix-Light; do
     find "$DATA/icons/$name" -mindepth 2 -maxdepth 2 -type d ! -name apps -exec rm -rf {} +
   done
 done
+
+# written last: an interrupted run is redone next time
+printf '%s\n' "$stamp" > "$stamp_file"

@@ -101,7 +101,7 @@ stdenvNoCC.mkDerivation {
     export XDG_DATA_DIRS="\''${XDG_DATA_DIRS:-}:/run/current-system/sw/share:/etc/profiles/per-user/\$(id -un)/share:\$HOME/.nix-profile/share:/var/lib/flatpak/exports/share:\$data/flatpak/exports/share:${vendorDirs}"
     export GEN=${generator}/bin/roudix-icons-auto THEMES=$out/share/icons PALETTES=${./palettes}
     export COLOR_APPS=${lib.escapeShellArg (lib.concatStringsSep " " colorApps)}
-    exec ${runtimeShell} ${./tools/regen-icons.sh}
+    exec ${runtimeShell} ${./tools/regen-icons.sh} "\$@"
     EOF
     chmod +x "$out/bin/roudix-icons-regen"
 
