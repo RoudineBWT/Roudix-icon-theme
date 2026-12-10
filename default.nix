@@ -20,11 +20,10 @@
 #     Roudix folders (tools/add_folder_colors.py);
 #   * animations, emotes, sync emblems, speaker devices...: copied from Papirus and
 #     recoloured (tools/add_papirus_gaps.py);
-#   * every other installed app (Zed, Stremio, Helium...): framed at login by
-#     `roudix-icons-regen`, which runs the Dux Icons generator (fork in ./dux) in the
-#     Roudix tile style into ~/.local/share/icons/Roudix-Auto (Roudix-Light-Auto),
-#     the first thing Roudix inherits from. Papirus / Adwaita are only read by
-#     the generator as a source of app glyphs.
+#   * every other installed app (Zed, Stremio, Helium...): drawn at login by
+#     `roudix-icons-regen` (tools/regen-icons.sh), which runs the Dux Icons generator (fork
+#     in ./dux) into ~/.local/share/icons: the Roudix-Auto fallback plus the selectable
+#     Roudix-Tinted / -Themed / -Color variants (and their Roudix-Light twins).
 #
 # `importedApps = false` drops the ~700 app icons converted from Tela / Papirus
 # (GPL-3.0, see LICENSES.md): those apps are then drawn by the generator too.
@@ -58,38 +57,10 @@ let
 
   vendorDirs = lib.makeSearchPath "share" [ papirus-icon-theme adwaita-icon-theme ];
 
-  variants = [
-    { name = "Roudix-Auto";       palette = ./palettes/auto-dark.json; }
-    { name = "Roudix-Light-Auto"; palette = ./palettes/auto-light.json; }
-  ];
-
-  # Apps kept in their original colours on the Roudix tile (icon names, case-sensitive).
-  # Every other app is "tinted": repainted in tones between the tile and the glyph colour,
-  # which keeps its details ("themed", a flat one-colour glyph, loses them).
+  # Apps kept in their original colours in the tinted themes (icon names, case-sensitive).
   colorApps = [
     "dev.noctalia.luciole"
   ];
-
-  # Same tile as the static theme (dark #2a211b / cream #f6ede3, rounded square).
-  genWith = out: v: style: ''
-    ${generator}/bin/roudix-icons-auto --out "${out}" --name "${v.name}" \
-      --palette ${v.palette} --shape rounded --gradient --highlight \
-      --app-style ${style} --no-folder-colors || exit 1
-  '';
-
-  gen = dir: v: ''
-    ${genWith "${dir}/${v.name}" v "tinted"}
-    sed -i 's/^Inherits=.*/Inherits=Adwaita,breeze,hicolor/' "${dir}/${v.name}/index.theme"
-    tmp=$(mktemp -d)
-    ${genWith "$tmp/color" v "color"}
-    for app in ${lib.escapeShellArgs colorApps}; do
-      for f in "$tmp"/color/*/apps/"$app".svg; do
-        [ -e "$f" ] || continue
-        cp --remove-destination "$f" "${dir}/${v.name}/''${f#"$tmp"/color/}"
-      done
-    done
-    rm -rf "$tmp"
-  '';
 in
 stdenvNoCC.mkDerivation {
   pname = "roudix-icon-theme";
@@ -118,16 +89,16 @@ stdenvNoCC.mkDerivation {
     sed -i 's/^Inherits=.*/Inherits=Roudix-Light-Auto,Adwaita,breeze,hicolor/' \
       "$out/share/icons/Roudix-Light/index.theme"
 
-    # Run at login (home-manager service) or by hand.
-    cat > "$out/bin/roudix-icons-regen" <<'EOF'
+    # Run at login (home-manager service) or by hand: see tools/regen-icons.sh.
+    cat > "$out/bin/roudix-icons-regen" <<EOF
     #!${runtimeShell}
-    # Frames the apps installed right now, in the Roudix tile style:
-    # ~/.local/share/icons/Roudix-Auto and Roudix-Light-Auto. Safe to re-run.
-    data=$XDG_DATA_HOME
-    [ -n "$data" ] || data=$HOME/.local/share
+    # Draws the apps installed right now: Roudix[-Light]-{Auto,Tinted,Themed,Color}. Safe to re-run.
+    data=\''${XDG_DATA_HOME:-\$HOME/.local/share}
     # a systemd user service does not always carry the NixOS profile dirs
-    export XDG_DATA_DIRS="$XDG_DATA_DIRS:/run/current-system/sw/share:/etc/profiles/per-user/$(id -un)/share:$HOME/.nix-profile/share:/var/lib/flatpak/exports/share:$data/flatpak/exports/share:${vendorDirs}"
-    ${lib.concatMapStrings (gen "$data/icons") variants}
+    export XDG_DATA_DIRS="\''${XDG_DATA_DIRS:-}:/run/current-system/sw/share:/etc/profiles/per-user/\$(id -un)/share:\$HOME/.nix-profile/share:/var/lib/flatpak/exports/share:\$data/flatpak/exports/share:${vendorDirs}"
+    export GEN=${generator}/bin/roudix-icons-auto THEMES=$out/share/icons PALETTES=${./palettes}
+    export COLOR_APPS=${lib.escapeShellArg (lib.concatStringsSep " " colorApps)}
+    exec ${runtimeShell} ${./tools/regen-icons.sh}
     EOF
     chmod +x "$out/bin/roudix-icons-regen"
 

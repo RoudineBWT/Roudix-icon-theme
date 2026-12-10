@@ -226,6 +226,10 @@ def main():
                         done.add(base); files += 1
         print(f"{variant} : {len(done)} noms Lucide, {files} fichiers")
         print("  demandés mais absents du thème :", len(set(NAMES) - done))
+    # traits -> tracés pleins (sinon GTK remplit les icônes symboliques)
+    import outline_strokes
+    sys.argv = [sys.argv[0], ROOT]
+    outline_strokes.main()
 
 
 main()

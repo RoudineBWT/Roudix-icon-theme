@@ -10,6 +10,7 @@ on:
       - "dux/**"
       - "palettes/**"
       - "tools/strip_imported_apps.py"
+      - "tools/regen-icons.sh"
       - "flake.nix"
       - "flake.lock"
       - ".github/workflows/build.yml"
@@ -21,6 +22,7 @@ on:
       - "dux/**"
       - "palettes/**"
       - "tools/strip_imported_apps.py"
+      - "tools/regen-icons.sh"
       - "flake.nix"
       - "flake.lock"
   workflow_dispatch:
