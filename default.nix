@@ -59,20 +59,36 @@ let
   vendorDirs = lib.makeSearchPath "share" [ papirus-icon-theme adwaita-icon-theme ];
 
   variants = [
-    { name = "Roudix-Auto";       palette = ./palettes/auto-dark.json;  glyph = "#FF8C42"; }
-    { name = "Roudix-Light-Auto"; palette = ./palettes/auto-light.json; glyph = "#E0661A"; }
+    { name = "Roudix-Auto";       palette = ./palettes/auto-dark.json; }
+    { name = "Roudix-Light-Auto"; palette = ./palettes/auto-light.json; }
   ];
 
-  # Same tile as the static theme (dark #2a211b / cream #f6ede3, orange glyph,
-  # rounded square). Glyphs drawn from GNOME / Papirus symbolic icons keep a
-  # neutral grey, so they are repainted with the glyph colour.
-  gen = dir: v: ''
-    ${generator}/bin/roudix-icons-auto --out "${dir}/${v.name}" --name "${v.name}" \
+  # Apps kept in their original colours on the Roudix tile (icon names, case-sensitive).
+  # Every other app is "tinted": repainted in tones between the tile and the glyph colour,
+  # which keeps its details ("themed", a flat one-colour glyph, loses them).
+  colorApps = [
+    "dev.noctalia.luciole"
+  ];
+
+  # Same tile as the static theme (dark #2a211b / cream #f6ede3, rounded square).
+  genWith = out: v: style: ''
+    ${generator}/bin/roudix-icons-auto --out "${out}" --name "${v.name}" \
       --palette ${v.palette} --shape rounded --gradient --highlight \
-      --app-style themed --no-folder-colors || exit 1
+      --app-style ${style} --no-folder-colors || exit 1
+  '';
+
+  gen = dir: v: ''
+    ${genWith "${dir}/${v.name}" v "tinted"}
     sed -i 's/^Inherits=.*/Inherits=Adwaita,breeze,hicolor/' "${dir}/${v.name}/index.theme"
-    find "${dir}/${v.name}/scalable/apps" -maxdepth 1 -type f -name '*.svg' ! -name 'dev.duxlabs*' \
-      -exec sed -i -E 's/#(444444|444|241f31|2e3436|bebebe)\b/${v.glyph}/Ig' {} +
+    tmp=$(mktemp -d)
+    ${genWith "$tmp/color" v "color"}
+    for app in ${lib.escapeShellArgs colorApps}; do
+      for f in "$tmp"/color/*/apps/"$app".svg; do
+        [ -e "$f" ] || continue
+        cp --remove-destination "$f" "${dir}/${v.name}/''${f#"$tmp"/color/}"
+      done
+    done
+    rm -rf "$tmp"
   '';
 in
 stdenvNoCC.mkDerivation {

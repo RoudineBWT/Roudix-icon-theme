@@ -90,7 +90,7 @@ Ce qui a été ajouté par `tools/add_cosmic.py <dépôt papirus-icon-theme>` (�
 Le thème n'hérite plus de Papirus : `Inherits=Roudix-Auto,Adwaita,breeze,hicolor`. Les apps que le jeu statique ne connaît pas
 (Zed, Stremio, Helium, Heroic…) sont **encadrées à la connexion** par `roudix-icons-regen`, qui lance le générateur
 [Dux Icons](https://github.com/duxlabs-dev/dux-icons) (fork MIT dans `dux/`, voir `dux/NOTICE`) avec le style des tuiles Roudix
-(carré arrondi, tuile `#2a211b` / `#f6ede3`, glyphe orange, `palettes/auto-*.json`) dans `~/.local/share/icons/Roudix-Auto`
+(carré arrondi, tuile `#2a211b` / `#f6ede3`, style `tinted` : tons orange qui gardent les détails ; les apps listées dans `colorApps` de `default.nix` restent en couleur ; `palettes/auto-*.json`) dans `~/.local/share/icons/Roudix-Auto`
 (`Roudix-Light-Auto`). Le jeu statique passe toujours en premier ; Dux ne comble que les trous, avec l'icône réellement installée.
 Papirus / Adwaita ne servent qu'à la génération, comme source de glyphes d'apps. Les glyphes gris des symboliques GNOME/Papirus
 (`#444444`, `#241f31`…) sont repeints en orange pour rester lisibles sur la tuile.
